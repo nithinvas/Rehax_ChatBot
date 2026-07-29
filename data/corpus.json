@@ -1,0 +1,250 @@
+[
+  {
+    "id": "context:1",
+    "text": "<!-- Canonical Rehax context, promoted after owner confirmation. --> # Rehax company context **Status:** Version 1 - owner-confirmed on 2026-07-29. The content below retains source references and distinctions between direct document evidence and chat-history context. It should be updated when newer official product, commercial, or regulatory material is added. **Review-only draft.** Use this as an internal working summary, not as final company policy or a public profile. ## 1) Statements directly supported by named document and page ### Working positioning - `ReHAX Medanta.pdf` presents Rehax as designing rehabilitation environments rather than only supplying equipment: it describes a patient-focused rehab space that combines clinical workflow, therapeutic spaces, equipment placement, and rehabilitation technologies, with goals of recovery and operational efficiency. [Source: `raw/product_docs/ReHAX Medanta.pdf`, pp. 1-3] - The same document states: “Beyond Equipment. We Design Rehabilitation Ecosystems.” and “We design complete rehabilitation environments, integrating clinical workflows, therapeutic spaces, and advanced rehabilitation technologies into a unified ecosystem that enhances patient outcomes while maximizing operational efficiency.” [Source: `raw/product_docs/ReHAX Medanta.pdf`, pp. 2-3] - The document also frames Rehax as shifting rehab planning from standalone equipment decisions to outcome-driven space optimization and modular ecosystems. [Source: `raw/product_docs/ReHAX Medanta.pdf`, pp. 5-7] ### Product / solution evidence - `ReHAX Medanta.pdf` names a modular rehabilitation ecosystem sample setup including RoboMill, SitStand, Zero Gravity Tredmill, OT Table, Active Passive Cycle, Mova, Zevya, Zevya C, and RoboWalker. [Source: `raw/product_docs/ReHAX Medanta.pdf`, pp. 8-9] - The same document says the ecosystem is intended to support multiple recovery stages and help hospitals avoid repeated infrastructure investment.",
+    "source_label": "Canonical Rehax context, Version 1",
+    "source_path": "knowledge/rehax_context.md",
+    "source_location": "section 1",
+    "source_type": "canonical_context"
+  },
+  {
+    "id": "context:2",
+    "text": "[Source: `raw/product_docs/ReHAX Medanta.pdf`, p. 5] - `Zero-Gravity-Treadmill.pdf` describes differential-air-pressure treadmill technology that reduces body weight during ambulation. It states a body-weight-support range of 20% to 100%. [Source: `raw/product_docs/Zero-Gravity-Treadmill.pdf`, pp. 1-2] - `Zero-Gravity-Treadmill.pdf` lists use cases in post-operative, cardiac, arthritis, and neurological rehabilitation. [Source: `raw/product_docs/Zero-Gravity-Treadmill.pdf`, pp. 2-4] - `meg rex catalogue.pdf` describes MagRex Peripheral Magnetic Stimulation as a non-contact, non-invasive system for clinical environments including pain management, orthopedics, urology, and physical medicine & rehabilitation, with up to 7.5 Tesla intensity, 1-150 Hz frequency range, water cooling, touchscreen controls, and a 360° articulating arm. [Source: `raw/product_docs/meg rex catalogue.pdf`, pp. 2-3] - The same catalogue also describes MagRex-T transcranial magnetic stimulation as a non-invasive medical device for clinical use in neurological and psychiatric conditions, with water cooling, touchscreen controls, and a 360° articulating arm. [Source: `raw/product_docs/meg rex catalogue.pdf`, pp. 4-5] - `Standing Device.pdf` describes Stand-EZ as a sit-to-stand device that provides minimal support to help a patient stand and move in a standing position. [Source: `raw/product_docs/Standing Device.pdf`, p. 1] - `Standing Device.pdf` also lists transfer-related and clinical-benefit statements, including reduced handling strain and other patient-support outcomes; these are document claims, not confirmed company policy. [Source: `raw/product_docs/Standing Device.pdf`, p. 2] - `REVA.pdf` and `SUPA.pdf` in the readable page index only expose a title/page fragment (`PRODUCT REVA`, `PRODUCT SUPA`) and do not provide usable product detail in the supplied text. [Source: `staging/product_docs/text.jsonl`, `raw/product_docs/REVA.pdf` p. 2; `raw/product_docs/SUPA.pdf` p.",
+    "source_label": "Canonical Rehax context, Version 1",
+    "source_path": "knowledge/rehax_context.md",
+    "source_location": "section 2",
+    "source_type": "canonical_context"
+  },
+  {
+    "id": "context:3",
+    "text": "2] ### Audience and commercial context - The readable product material repeatedly refers to hospitals, rehabilitation centres, clinicians, therapists, and patients as the implied audience. [Source: `raw/product_docs/ReHAX Medanta.pdf`, pp. 1-3; `raw/product_docs/Zero-Gravity-Treadmill.pdf`, pp. 2-4; `raw/product_docs/meg rex catalogue.pdf`, pp. 2-5] - `ReHAX Medanta.pdf` also connects rehab design to investment planning, equipment utilization, and operational efficiency. [Source: `raw/product_docs/ReHAX Medanta.pdf`, pp. 4-7, 13] ## 2) Owner-confirmed context from chat history These items appear in local chats and briefings, but they should be treated as discussion history or working ideas unless confirmed against current source material. - Chats suggest Rehax may be positioning itself as a company that designs, delivers, and deploys rehab spaces, with equipment planning, operations management, and clinical protocols. [Source: `reviews/offline_topic_briefings/product.md`; `reviews/offline_topic_briefings/marketing.md`] - Chat context also suggests a plan to set up rehab centres focused on neuro, ortho, gynecology, and spinal use cases, and to sell the required products. [Source: `reviews/offline_topic_briefings/product.md`; `reviews/offline_topic_briefings/sales.md`; `reviews/offline_topic_briefings/strategy.md`] - Several chats reference import, distribution, and India market activity, including CDSCO-related discussions, but these do not confirm current regulatory status, route-to-market, or active licensing. [Source: `reviews/offline_topic_briefings/sales.md`; `reviews/offline_topic_briefings/strategy.md`] - Chat discussions mention possible distribution interest for external brands and other companies, but these are not confirmed partnerships.",
+    "source_label": "Canonical Rehax context, Version 1",
+    "source_path": "knowledge/rehax_context.md",
+    "source_location": "section 3",
+    "source_type": "canonical_context"
+  },
+  {
+    "id": "context:4",
+    "text": "[Source: `reviews/offline_topic_briefings/sales.md`; `reviews/offline_topic_briefings/strategy.md`] - Chat discussions also mention using modular systems, robotics, VR, and AI-driven protocols in proposals and presentations; these are ideation and sales-context notes, not confirmed current offers. [Source: `reviews/offline_topic_briefings/product.md`; `reviews/offline_topic_briefings/marketing.md`; `reviews/offline_topic_briefings/strategy.md`] ## 3) Follow-ups and maintenance items - Which items in the sample ecosystem are current Rehax products, partner products, demo items, or legacy/proposed items. [Source: `raw/product_docs/ReHAX Medanta.pdf`, pp. 8-9] - Whether Rehax currently sells, services, distributes, or only showcases the products described in the supplied PDFs. [Source: `raw/product_docs/ReHAX Medanta.pdf`, pp. 5-7; `raw/product_docs/Zero-Gravity-Treadmill.pdf`, pp. 1-4; `raw/product_docs/meg rex catalogue.pdf`, pp. 2-5; `raw/product_docs/Standing Device.pdf`, pp. 1-2] - Which clinical-benefit, protocol, and outcome statements are approved for external marketing or sales use. [Source: `raw/product_docs/Zero-Gravity-Treadmill.pdf`, pp. 2-4; `raw/product_docs/Standing Device.pdf`, p. 2; `raw/product_docs/meg rex catalogue.pdf`, pp. 2-5] - Current customer priority, geography, buyer roles, pricing, financing, installation, warranty, maintenance, and training model. [Source: `reviews/facts_to_confirm.md`] - Whether OCR is still needed for the PDFs with limited or unreadable text, especially `ERGO.pdf`, `MOVA.pdf`, `Robomill.pdf`, `Robowalker.pdf`, `REVA.pdf`, `SUPA.pdf`, and `Zevya .pdf`. [Source: `knowledge/rehax_context_draft.md`] - Whether the public-site snapshot should be used at all as messaging support, since the local note says its JavaScript-rendered page did not yield enough readable copy to act as a primary source.",
+    "source_label": "Canonical Rehax context, Version 1",
+    "source_path": "knowledge/rehax_context.md",
+    "source_location": "section 4",
+    "source_type": "canonical_context"
+  },
+  {
+    "id": "context:5",
+    "text": "[Source: `knowledge/rehax_context_draft.md`] ## Source rules to keep using - Prefer the supplied product PDFs for product descriptions. [Source: `knowledge/rehax_context_draft.md`] - Treat chat briefings as supporting context only; they are useful for hypotheses but not current policy by themselves. [Source: `knowledge/rehax_context_draft.md`; `reviews/offline_topic_briefings/product.md`; `reviews/offline_topic_briefings/sales.md`; `reviews/offline_topic_briefings/marketing.md`; `reviews/offline_topic_briefings/strategy.md`] - Do not assume a document describing a product means Rehax currently sells, markets, services, or has regulatory approval for it. Those points still need confirmation. [Source: `knowledge/rehax_context_draft.md`]",
+    "source_label": "Canonical Rehax context, Version 1",
+    "source_path": "knowledge/rehax_context.md",
+    "source_location": "section 5",
+    "source_type": "canonical_context"
+  },
+  {
+    "id": "product_doc:a1e20219667c67e33650:2:1",
+    "text": "PRODUCT REVA",
+    "source_label": "REVA.pdf",
+    "source_path": "raw/product_docs/REVA.pdf",
+    "source_location": "page 2",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:ab44b2a3350738baa4aa:1:1",
+    "text": "M E D A N T A Powered by T h is r e h a b s e t u p is d e s ig n e d t o c r e a t e a f u n c t io n a l a n d p a t ie n t - f o c u s e d h e a lin g s p a c e . T h e la y o u t e n s u r e s e f f ic ie n t w o r k f lo w , o p t im a l e q u ip m e n t p la c e m e n t , a n d a c a lm , o p e n e n v ir o n m e n t t h a t s u p p o r t s m o b ilit y , s t r e n g t h t r a in in g , a n d o v e r a ll r e c o v e r y .",
+    "source_label": "ReHAX Medanta.pdf",
+    "source_path": "raw/product_docs/ReHAX Medanta.pdf",
+    "source_location": "page 1",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:ab44b2a3350738baa4aa:2:1",
+    "text": "B e y o n d E q u i p m e n t . W e D e s i g n R e h a b i l i t a t i o n E c o s y s t e m s .",
+    "source_label": "ReHAX Medanta.pdf",
+    "source_path": "raw/product_docs/ReHAX Medanta.pdf",
+    "source_location": "page 2",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:ab44b2a3350738baa4aa:3:1",
+    "text": "Rehabilitation is not just about the equipment. It's about the environment where recovery happens. Your Space. Our Design. Better Recovery. Better Business. Because Better Rehabilitation Begins with Better Design. Modern rehabilitation demands more than isolated therapy machines. Recovery is influenced by how patients move through a space, how therapists interact with technology, how efficiently departments operate, and how every rehabilitation phase is connected into one seamless journey. At ReHAX, we don't simply supply rehabilitation equipment. We design complete rehabilitation environments, integrating clinical workflows, therapeutic spaces, and advanced rehabilitation technologies into a unified ecosystem that enhances patient outcomes while maximizing operational efficiency.",
+    "source_label": "ReHAX Medanta.pdf",
+    "source_path": "raw/product_docs/ReHAX Medanta.pdf",
+    "source_location": "page 3",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:ab44b2a3350738baa4aa:4:1",
+    "text": "T h e r e h a b i l i t a t i o n e n v i r o n m e n t d i r e c t l y i n f l u e n c e s b o t h p a t i e n t c o n f i d e n c e a n d c l i n i c a l o u t c o m e s T r a d i t i o n a l R e h a b i l i t a t i o n C e n t e r s L e a v e R e c o v e r y P o t e n t i a l U n t a p p e d C u r r e n t r e h a b i l i t a t i o n e n v i r o n m e n t s o f t e n f a c e Generic layouts not designed around patient recovery Environment Accessibility Therapist Efficiency Progressive Recovery Experience Equipment Placement Underutilized rehabilitation equipment Higher investment for expanding services Poor patient engagement Inefficient therapist movement E v e r y r e h a b i l i t a t i o n j o u r n e y d e p e n d s o n",
+    "source_label": "ReHAX Medanta.pdf",
+    "source_path": "raw/product_docs/ReHAX Medanta.pdf",
+    "source_location": "page 4",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:ab44b2a3350738baa4aa:5:1",
+    "text": "INTELLIGENT SPACE DESIGN CLINICAL EFFICIENCY BETTER PATIENT EXPERIENCE MODULAR REHABILITATION EQUIPMENT SCALABLE INFRASTRUCTU RE The ReHAX Ecosystem One Investment. Multiple Recovery Possibilities. Core Pillars Instead of selling standalone equipment... ReHAX creates modular rehabilitation ecosystems where every product is designed to support multiple recovery stages. This enables hospitals to deliver comprehensive rehabilitation programs without repeatedly investing in new infrastructure.",
+    "source_label": "ReHAX Medanta.pdf",
+    "source_path": "raw/product_docs/ReHAX Medanta.pdf",
+    "source_location": "page 5",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:ab44b2a3350738baa4aa:6:1",
+    "text": "A Smarter Investment for Every Rehabilitation Center",
+    "source_label": "ReHAX Medanta.pdf",
+    "source_path": "raw/product_docs/ReHAX Medanta.pdf",
+    "source_location": "page 6",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:ab44b2a3350738baa4aa:7:1",
+    "text": "Instead of asking... ReHAX helps hospitals ask... ReHAX transforms rehabilitation planning from procurement decisions into outcome driven space optimization \"How can every square foot generate better recovery outcomes?\"\"Which equipment should we buy?\" D e s i g n T h a t D e l i v e r s C l i n i c a l V a l u e a n d B u s i n e s s V a l u e",
+    "source_label": "ReHAX Medanta.pdf",
+    "source_path": "raw/product_docs/ReHAX Medanta.pdf",
+    "source_location": "page 7",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:ab44b2a3350738baa4aa:8:1",
+    "text": "RoboMill SitStand Zero Gravity Tredmill OT Table Active Passive Cycle Mova Zevya",
+    "source_label": "ReHAX Medanta.pdf",
+    "source_path": "raw/product_docs/ReHAX Medanta.pdf",
+    "source_location": "page 8",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:ab44b2a3350738baa4aa:9:1",
+    "text": "Zevya C RoboWalker",
+    "source_label": "ReHAX Medanta.pdf",
+    "source_path": "raw/product_docs/ReHAX Medanta.pdf",
+    "source_location": "page 9",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:ab44b2a3350738baa4aa:13:1",
+    "text": "Higher Equipment Utilization Optimized Space Planning Faster Return on Investment Faster Return on Investment Future Ready Infrastructure Better Patient Outcomes Stronger Hospital Positioning Invest Once. Recover Better. Grow Smarter.",
+    "source_label": "ReHAX Medanta.pdf",
+    "source_path": "raw/product_docs/ReHAX Medanta.pdf",
+    "source_location": "page 13",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:ab44b2a3350738baa4aa:14:1",
+    "text": "P o w e re d b y B u i l d i n g t h e F u t u r e o f R e h a b i l i t a t i o n T o g e t h e r",
+    "source_label": "ReHAX Medanta.pdf",
+    "source_path": "raw/product_docs/ReHAX Medanta.pdf",
+    "source_location": "page 14",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:2fd8b3d5d77bf9ad8314:2:1",
+    "text": "PRODUCT SUPA",
+    "source_label": "SUPA.pdf",
+    "source_path": "raw/product_docs/SUPA.pdf",
+    "source_location": "page 2",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:a75de7074f55477ce2f9:1:1",
+    "text": "OPERATIONS WITH STAND-EZ: FLEXMOTIV PATIENT HANDLING DEVICES AND MOBILITY AIDS Stand-EZ is primarily a sit to stand device used to make the patient stand by providing minimal support allowing for opportunities to strengthen trunk and arm muscles. It also allows patients to move around in their environment while standing. WHAT IS STAND-EZ? Transfer between two seated postures. E.g. Seated on bed to wheelchair or wheelchair to toilet seat vice-versa Sitting to standing position for clinical benefits and inspection. TRANSFERING STANDING WWW.GOFLEXMO.COM",
+    "source_label": "Standing Device.pdf",
+    "source_path": "raw/product_docs/Standing Device.pdf",
+    "source_location": "page 1",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:a75de7074f55477ce2f9:2:1",
+    "text": "THE PROBLEMS WITH MANUAL HANDLING: Due to lack of hospital staff and training provided, most of them mishandle the patients. Hospital staff handling patient’s technique can tend to lift the patient rather than performing a weight transfer because of insufficient knowledge transfer. Reduction in risk of back or shoulder over exertion injury Reduction in back pain, neck and joint soreness and muscle fatigue Reduction in chronic discomfort Bone density maintenance Improvement in muscle strength and posture Reduction in pressure ulcers Better bladder and bowel function leading to efficient lower digestion system, reducing constipation Reduction in urinary tract infection and kidney stones formation Heart and lung health by better blood circulation Elimination of contagious diseases. CLINICAL BENEFITS OF PATIENTS: WWW.GOFLEXMO.COM",
+    "source_label": "Standing Device.pdf",
+    "source_path": "raw/product_docs/Standing Device.pdf",
+    "source_location": "page 2",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:3b56d35a80b249449cbd:1:1",
+    "text": "Zero Gravity Treadmill Clinical Applications & Rehabilitation Protocols Zero gravity treadmill technology represents a paradigm shift in rehabilitation medicine, utilizing differential air pressure to reduce body weight during ambulation. This evidence-based modality enables clinicians to safely progress patients through early mobilization while minimizing stress on healing tissues and compromised cardiovascular systems. POST-OPERATIVE CARDIAC ARTHRITIS NEUROLOGICAL",
+    "source_label": "Zero-Gravity-Treadmill.pdf",
+    "source_path": "raw/product_docs/Zero-Gravity-Treadmill.pdf",
+    "source_location": "page 1",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:3b56d35a80b249449cbd:2:1",
+    "text": "Clinical Use Cases Zero gravity treadmill systems provide clinicians with precise body weight support ranging from 20% to 100%, enabling individualized treatment protocols across multiple patient populations. The technology's versatility allows for controlled progression while monitoring real-time gait mechanics and cardiovascular response. Post-Operative Rehabilitation Indications: ACL reconstruction, total knee arthroplasty (TKA), fracture repair, joint replacement procedures Clinical Benefits: Early weight- bearing initiation, pain-free movement progression, reduced joint stress during healing phase, accelerated return to function Cardiac Rehabilitation Indications: Post-myocardial infarction (MI), cardiac surgery recovery, heart failure management, coronary artery disease Clinical Benefits: Safe aerobic conditioning with reduced orthopedic stress, measurable VO₂ improvements, controlled exercise progression, enhanced cardiac output Arthritis Management Indications: Osteoarthritis of knee and hip, inflammatory arthritis, chronic joint pain, pre-operative conditioning Clinical Benefits: Load-controlled ambulation reducing joint compression, pain reduction during exercise, maintained cardiovascular fitness, improved strength and mobility Neurological Recovery Indications: Stroke rehabilitation, traumatic brain injury (TBI), Parkinson's disease, cerebral palsy (CP), multiple sclerosis Clinical Benefits: Motor pattern relearning, gait normalization through repetition, reduced fall risk during training, real-time biomechanical feedback",
+    "source_label": "Zero-Gravity-Treadmill.pdf",
+    "source_path": "raw/product_docs/Zero-Gravity-Treadmill.pdf",
+    "source_location": "page 2",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:3b56d35a80b249449cbd:3:1",
+    "text": "Post-Operative & Cardiac Rehabilitation Protocols Evidence-based protocols demonstrate significant functional improvements when zero gravity treadmill interventions are implemented systematically. These standardized approaches allow clinicians to objectively measure progress while adjusting body weight support parameters based on patient tolerance and healing timelines. Post-Operative (ACL/TKA) Weeks 1-3: Early Loading Phase Body weight support: 50% BW during ambulation Primary focus: Gait pattern normalization, avoiding compensatory movements Clinical outcomes: Increased range of motion (ROM), decreased pain scores, quadriceps activation restoration Frequency: 3-5 sessions weekly, 15-20 minutes per session Weeks 6-10: Running Return Phase Body weight support: Progressed to 60-75% BW Activity progression: Walk-jog intervals, controlled acceleration drills Clinical outcomes: Enhanced endurance capacity, improved lower extremity strength, advanced gait analytics demonstrating symmetry Objective measures: Functional hop testing, isokinetic strength assessment Cardiac Rehabilitation Phase 1-2: Early Conditioning Protocol Duration: 45-60 minutes per session Frequency: 3 sessions weekly over 8-10 weeks Physiological adaptations: VO₂ improvements of 10-15%, increased cardiac output, improved stroke volume Monitoring parameters: Heart rate response, perceived exertion (RPE), ECG telemetry when indicated Stress Testing Safe Pathway Application: Reduced weight-bearing protocols for post-MI patients requiring functional assessment Clinical benefits: Decreased orthopedic stress during cardiac stress testing, safer maximal effort tolerance, improved aerobic fitness markers Safety profile: Reduced fall risk compared to conventional treadmill testing, controlled loading for deconditioned patients",
+    "source_label": "Zero-Gravity-Treadmill.pdf",
+    "source_path": "raw/product_docs/Zero-Gravity-Treadmill.pdf",
+    "source_location": "page 3",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:3b56d35a80b249449cbd:4:1",
+    "text": "Arthritis & Neurological Rehabilitation Protocols Systematic application of body weight support technology in arthritis and neurological populations demonstrates clinically meaningful improvements in pain, function, and motor control. These protocols emphasize gradual progression with objective outcome measurement to guide treatment modifications. Osteoarthritis Protocol Weeks 1-2: Pain Relief Phase Body weight support: 70-80% BW to minimize joint compression forces Duration: 15 minutes continuous walking, progressing as tolerated Clinical outcomes: Reduced pain scores (VAS/NRS), improved joint mobility, enhanced patient confidence in movement Adjunct interventions: May be combined with strengthening exercises off treadmill Weeks 2-4: Strength Building Phase Exercise progression: Add bodyweight squats (30° knee flexion), 5-minute intervals, 1% incline walking Functional outcomes: Improved Timed Up and Go (TUG) scores, increased 10- meter walk speed, enhanced ROM measurements Long-term benefits: Sustained pain reduction, improved functional mobility, delayed joint replacement consideration Neurological Recovery (Stroke/CP) Phase 1: Gait Relearning Protocol Session parameters: 40 minutes per session, 3 sessions weekly over 10 weeks Technology integration: Real-time video feedback for movement awareness and motor learning enhancement Clinical outcomes: Improved gait symmetry indices, stride length normalization, reduced step-to-step variability Patient engagement: Visual feedback promotes active participation in motor retraining Stride Smart Analytics Integration Real-time monitoring: Continuous gait asymmetry detection and correction cuing Biomechanical parameters: Step length, cadence, ground contact time, single- limb support duration Motor learning benefits: Enhanced neuroplasticity through repetitive task- specific practice, immediate knowledge of performance, self-correction capabilities Documentation: Objective data tracking for insurance justification and",
+    "source_label": "Zero-Gravity-Treadmill.pdf",
+    "source_path": "raw/product_docs/Zero-Gravity-Treadmill.pdf",
+    "source_location": "page 4",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:3b56d35a80b249449cbd:4:2",
+    "text": "outcome measurement",
+    "source_label": "Zero-Gravity-Treadmill.pdf",
+    "source_path": "raw/product_docs/Zero-Gravity-Treadmill.pdf",
+    "source_location": "page 4",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:b4506de30c00f74e8ff8:21:1",
+    "text": "10",
+    "source_label": "Zevya .pdf",
+    "source_path": "raw/product_docs/Zevya .pdf",
+    "source_location": "page 21",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:9543c1b39652f69eed2b:1:1",
+    "text": "MAG REX Electromagnetic Stimulator",
+    "source_label": "meg rex catalogue.pdf",
+    "source_path": "raw/product_docs/meg rex catalogue.pdf",
+    "source_location": "page 1",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:9543c1b39652f69eed2b:2:1",
+    "text": "Physical Medicine & Rehabilitation Mag Rex 7.5 Tesla PERIPHERAL MAGNETIC STIMULATOR (PMS) OVERVIEW MagRex® Peripheral Magnetic Stimulation (PMS) is an advanced, non-contact and non-invasive therapeutic system designed to deliver high-intensity electromagnetic stimulation to peripheral nerves, muscles, and soft tissues. The system is intended for use in clinical environments including pain management, orthopedics, urology, and physical medicine & rehabilitation. MagRex enables deep tissue stimulation without electrodes, offering a comfortable alternative to conventional electrical stimulation therapies. TECHNOLOGY PRINCIPLE MagRex PMS generates rapidly changing electromagnetic fields that induce electrical currents in targeted tissues. The system allows stimulation without direct skin contact, improving patient comfort and clinical efficiency. CLINICAL INDICATIONS MagRex PMS is indicated for use in: Treatment protocols should be selected by qualified healthcare professionals based on patient assessment. • Acute and chronic pain • Ligament injuries • Inflammatory conditions • Musculoskeletal rehabilitation • Urinary incontinence • Soft tissue regeneration FIELDS OF APPLICATION 02 Pain Medicine Orthopedics Urology",
+    "source_label": "meg rex catalogue.pdf",
+    "source_path": "raw/product_docs/meg rex catalogue.pdf",
+    "source_location": "page 2",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:9543c1b39652f69eed2b:3:1",
+    "text": "KEY FEATURES Non -Contact / Non-Invasive Therapy No needles, no surgery, and no skin preparation required. Deep Tissue Penetration Magnetic fields enable stimulation of deeper structures compared to surface electrical stimulation. Water Cooling System Integrated cooling system supports stable high-power output and prolonged use. 10.1-inch Touchscreen Interface User-friendly interface for easy program selection and parameter adjustment. 360° Articulating Arm Flexible positioning for accurate applicator placement across various anatomical regions. TECHNICAL SPECIFICATIONS Parameter Specification Device Type : Peripheral Magnetic Stimulator Magnetic Intensity : Up to 7.5 Tesla Frequency Range : 1to 150 Hz Programs : 30 Basic + 30 Custom Modulation : 4 Modes Display : 10.1-inch Touchscreen Cooling System : Water Cooling Applicator Arm : 360° Rotatable Application Type : Non-contact, Non-invasive Treatment Programs : 30 Basic Programs",
+    "source_label": "meg rex catalogue.pdf",
+    "source_path": "raw/product_docs/meg rex catalogue.pdf",
+    "source_location": "page 3",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:9543c1b39652f69eed2b:4:1",
+    "text": "Mag Rex-T 7.5 Tesla TRANSCRANIAL MAGNETIC STIMULATION (TMS) OVERVIEW MagRex‑T® Transcranial Magnetic Stimulation (TMS) is a non-invasive medical device designed to deliver targeted electromagnetic stimulation to specific regions of the brain. The system is intended for clinical use in neurological and psychiatric conditions, supporting neuromodulation through controlled magnetic pulses without the need for surgery, anesthesia, or implanted electrodes. MagRex‑T enables precise cortical stimulation with a patient-friendly and clinician-controlled interface. TECHNOLOGY PRINCIPLE MagRex‑T generates rapidly changing magnetic fields that induce electrical currents in cortical neurons.Depending on stimulation parameters and target location, TMS may influence brain networks associated with mood, cognition, and motor control. CLINICAL INDICATIONS MagRex‑T is used in clinical environments for: Treatment protocols must be selected by qualified healthcare professionals.professionals based on patient assessment. • Depression • Bipolar disorder • Dementia • Parkinson’s disease • Other neurological and psychiatric conditions (based on clinical judgment and regulatory approval) FIELDS OF APPLICATION 02 Pain Medicine Orthopedics Urology Physical Medicine & Rehabilitation",
+    "source_label": "meg rex catalogue.pdf",
+    "source_path": "raw/product_docs/meg rex catalogue.pdf",
+    "source_location": "page 4",
+    "source_type": "product_pdf"
+  },
+  {
+    "id": "product_doc:9543c1b39652f69eed2b:5:1",
+    "text": "KEY FEATURES Non-Invasive Brain Stimulation No needles, no surgery, and no skin preparation required. Targeted Neuromodulation Ergonomic coil design allows focused stimulation of specific cortical regions. Water Cooling System Integrated cooling system supports stable high-power output and prolonged use. 10.1-inch Touchscreen Interface User-friendly interface for easy program selection and parameter adjustment. Painless Treatment Approach Designed to provide stimulation with minimal discomfort. 360° Articulating Arm Flexible positioning for accurate applicator placement across various anatomical regions. TECHNICAL SPECIFICATIONS Parameter Specification Device Type Transcranial Magnetic Stimulator Magnetic Intensity Up to 7.5 Tesla Stimulation Modes TMS / rTMS / TBS Display :10.1-inch Touchscreen Cooling System :Water Cooling Arm System :360° Rotatable Application Type :Non-invasive Treatment Programs : 30 Basic Programs Frequency Range : 1to 150 Hz",
+    "source_label": "meg rex catalogue.pdf",
+    "source_path": "raw/product_docs/meg rex catalogue.pdf",
+    "source_location": "page 5",
+    "source_type": "product_pdf"
+  }
+]
