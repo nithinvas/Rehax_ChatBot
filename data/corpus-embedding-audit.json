@@ -1,10 +1,10 @@
 {
-  "chunks": 31,
+  "chunks": 124,
   "dimensions": 256,
   "model": "text-embedding-3-small",
   "note": "Embeddings are a semantic retrieval index; source text and citations remain local.",
   "usage": {
-    "prompt_tokens": 5001,
-    "total_tokens": 5001
+    "prompt_tokens": 14799,
+    "total_tokens": 14799
   }
 }

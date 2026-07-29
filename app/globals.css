@@ -37,7 +37,7 @@ h1 { font-size:23px; margin:5px 0 0; font-weight:700; }
 .message-body { white-space:pre-wrap; line-height:1.65; font-size:15px; }
 .typing { color:var(--muted); }
 .sources { margin-top:17px; border-top:1px solid var(--line); padding-top:12px; display:grid; gap:7px; }
-.sources > span { font-size:10px; font-weight:800; letter-spacing:.11em; color:var(--muted); }
+.sources > summary { font-size:11px; font-weight:800; letter-spacing:.04em; color:var(--muted); cursor:pointer; }
 .source { display:flex; gap:9px; color:#40554e; font-size:12px; }
 .source b { color:var(--accent); }
 .source small { display:block; color:#7f918b; margin-top:2px; }

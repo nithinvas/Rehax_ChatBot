@@ -25,7 +25,7 @@
   },
   {
     "id": "context:4",
-    "text": "[Source: `reviews/offline_topic_briefings/sales.md`; `reviews/offline_topic_briefings/strategy.md`] - Chat discussions also mention using modular systems, robotics, VR, and AI-driven protocols in proposals and presentations; these are ideation and sales-context notes, not confirmed current offers. [Source: `reviews/offline_topic_briefings/product.md`; `reviews/offline_topic_briefings/marketing.md`; `reviews/offline_topic_briefings/strategy.md`] ## 3) Follow-ups and maintenance items - Which items in the sample ecosystem are current Rehax products, partner products, demo items, or legacy/proposed items. [Source: `raw/product_docs/ReHAX Medanta.pdf`, pp. 8-9] - Whether Rehax currently sells, services, distributes, or only showcases the products described in the supplied PDFs. [Source: `raw/product_docs/ReHAX Medanta.pdf`, pp. 5-7; `raw/product_docs/Zero-Gravity-Treadmill.pdf`, pp. 1-4; `raw/product_docs/meg rex catalogue.pdf`, pp. 2-5; `raw/product_docs/Standing Device.pdf`, pp. 1-2] - Which clinical-benefit, protocol, and outcome statements are approved for external marketing or sales use. [Source: `raw/product_docs/Zero-Gravity-Treadmill.pdf`, pp. 2-4; `raw/product_docs/Standing Device.pdf`, p. 2; `raw/product_docs/meg rex catalogue.pdf`, pp. 2-5] - Current customer priority, geography, buyer roles, pricing, financing, installation, warranty, maintenance, and training model. [Source: `reviews/facts_to_confirm.md`] - Whether OCR is still needed for the PDFs with limited or unreadable text, especially `ERGO.pdf`, `MOVA.pdf`, `Robomill.pdf`, `Robowalker.pdf`, `REVA.pdf`, `SUPA.pdf`, and `Zevya .pdf`. [Source: `knowledge/rehax_context_draft.md`] - Whether the public-site snapshot should be used at all as messaging support, since the local note says its JavaScript-rendered page did not yield enough readable copy to act as a primary source.",
+    "text": "[Source: `reviews/offline_topic_briefings/sales.md`; `reviews/offline_topic_briefings/strategy.md`] - Chat discussions also mention using modular systems, robotics, VR, and AI-driven protocols in proposals and presentations; these are ideation and sales-context notes, not confirmed current offers. [Source: `reviews/offline_topic_briefings/product.md`; `reviews/offline_topic_briefings/marketing.md`; `reviews/offline_topic_briefings/strategy.md`] ## 3) Follow-ups and maintenance items - Which items in the sample ecosystem are current Rehax products, partner products, demo items, or legacy/proposed items. [Source: `raw/product_docs/ReHAX Medanta.pdf`, pp. 8-9] - Whether Rehax currently sells, services, distributes, or only showcases the products described in the supplied PDFs. [Source: `raw/product_docs/ReHAX Medanta.pdf`, pp. 5-7; `raw/product_docs/Zero-Gravity-Treadmill.pdf`, pp. 1-4; `raw/product_docs/meg rex catalogue.pdf`, pp. 2-5; `raw/product_docs/Standing Device.pdf`, pp. 1-2] - Which clinical-benefit, protocol, and outcome statements are approved for external marketing or sales use. [Source: `raw/product_docs/Zero-Gravity-Treadmill.pdf`, pp. 2-4; `raw/product_docs/Standing Device.pdf`, p. 2; `raw/product_docs/meg rex catalogue.pdf`, pp. 2-5] - Current customer priority, geography, buyer roles, pricing, financing, installation, warranty, maintenance, and training model. [Source: `reviews/facts_to_confirm.md`] - Text from all supplied product PDFs is now searchable through on-device OCR (completed 2026-07-29). OCR is a working extraction; verify important external-facing claims against the relevant original PDF page. [Source: `staging/product_docs/ocr_text.jsonl`] - Whether the public-site snapshot should be used at all as messaging support, since the local note says its JavaScript-rendered page did not yield enough readable copy to act as a primary source.",
     "source_label": "Canonical Rehax context, Version 1",
     "source_path": "knowledge/rehax_context.md",
     "source_location": "section 4",
@@ -40,12 +40,252 @@
     "source_type": "canonical_context"
   },
   {
+    "id": "product-catalog:1",
+    "text": "# Rehax product catalogue - supplied-document index **Purpose:** This is the complete product-name index for the PDFs currently supplied to the chatbot. Use it when someone asks to list products. It is a document index, not a confirmation of current commercial availability, ownership, partnership, regulatory status, or serviceability. ## Rehax-branded product brochures - **ERGO (Hand ERGO)**, **ERGO Lift**, and **ERGO Vision** - named in `ERGO.pdf`. [Source: `raw/product_docs/ERGO.pdf`, pp. 1-2] - **MOVA** - balance-function training and evaluation system. [Source: `raw/product_docs/MOVA.pdf`, pp. 1-2] - **REVA** - sitting rehabilitation system. [Source: `raw/product_docs/REVA.pdf`, pp. 1-2] - **RoboMill** - electric legs rehabilitation training robot. [Source: `raw/product_docs/Robomill.pdf`, pp. 1-2] - **RoboWalker** - electric legs rehabilitation training robot. [Source: `raw/product_docs/Robowalker.pdf`, pp. 1-2] - **SUPA** - bedside/supine rehabilitation trainer. [Source: `raw/product_docs/SUPA.pdf`, pp. 1-2] - **Zevya** - ceiling lift rehabilitation system. [Source: `raw/product_docs/Zevya .pdf`, pp. 1-2] ## Named ecosystem components in the ReHAX Medanta setup - **SitStand**, **Zero Gravity Treadmill**, **OT Table**, **Active Passive Cycle**, and **Zevya C** are named alongside RoboMill, Mova, Zevya, and RoboWalker in the sample ecosystem. [Source: `raw/product_docs/ReHAX Medanta.pdf`, pp. 8-9] ## Other supplied product material - **MagRex** and **MagRex-T** are named in `meg rex catalogue.pdf`. [Source: `raw/product_docs/meg rex catalogue.pdf`, pp. 2-5] - **Stand-EZ** is named in `Standing Device.pdf`; its document is branded FLEXMO. [Source: `raw/product_docs/Standing Device.pdf`, p. 1] The supplied Zero Gravity Treadmill document uses the generic product name **Zero Gravity Treadmill** and does not identify a separate model name. [Source: `raw/product_docs/Zero-Gravity-Treadmill.pdf`, p. 1]",
+    "source_label": "Product catalogue (supplied documents)",
+    "source_path": "knowledge/product_catalog.md",
+    "source_location": "section 1",
+    "source_type": "product_catalog"
+  },
+  {
+    "id": "product_doc:f95dcc8e44f6b5229419:1:1",
+    "text": "ReHAX HAND ERGO REHABILITATION SYSTEM",
+    "source_label": "ERGO.pdf",
+    "source_path": "raw/product_docs/ERGO.pdf",
+    "source_location": "page 1",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:f95dcc8e44f6b5229419:2:1",
+    "text": "PRODUCT ERGO Feature ERGO ERGO LIFT ERGO VISION Table height NO Yes Yes Games No No Yes Reports generation No No Yes Product Principle Use mechanical structure to do upper limb joint function training of flexion and expand the joint range of motion, to improve the hand proprioception, function and extension, rotation, grasp and others, to improve muscle strength and endurance, hand-eye coordination ability. Application scope Rehabilitation training for patients with hand dysfunction caused by rheumatoid arthritis, cerebrovascular disease, hand hand joint movement limitation, and osteoarthritis, hand fracture surgery, hand muscle weakness. Product features • Comprehensive function training device • High-efficiency training modes • Precise resistance regulation • Humanized design www.rehax.in",
+    "source_label": "ERGO.pdf",
+    "source_path": "raw/product_docs/ERGO.pdf",
+    "source_location": "page 2",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:f95dcc8e44f6b5229419:3:1",
+    "text": "5 fingers grasp and pinch training Finger flexion function training function Pull-up training function Pull training function Finger stretch training Thumb training function Ball training function training function Forearm rotation Column grip training function Wrist ulnar extension Provide wrist flexion Coordination Lateral pinch training 12 Comprehensive Training Functions finger movement, grip and pinch strength, wrist flexion and extension, forearm The system offers 12 specialized upper-limb training activities designed to improve interchangeable mechanical attachments, patients can practise grasping, pulling, rotation, joint mobility and hand-eye coordination. Through a range of supports repetitive, task-specific exercise and can be selected according to the stretching, rotating, pinching and controlled reaching movements. Each module Adjustable resistance enables therapists to gradually increase the level of difficulty patient's functional ability, affected movement pattern and rehabilitation goals. as strength and control improve, while supported hand and forearm positioning helps patients perform exercises with greater comfort, stability and safety. The components of upper-limb function to be addressed within a structured variety of training options also keeps therapy engaging and allows multiple rehabilitation programme. www.rehax.in",
+    "source_label": "ERGO.pdf",
+    "source_path": "raw/product_docs/ERGO.pdf",
+    "source_location": "page 3",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:f95dcc8e44f6b5229419:4:1",
+    "text": "Product Principle training, including flexion, extension, rotation, grasping and other The device uses mechanical structures to provide upper-limb joint functional movements. It helps improve muscle strength and endurance, increase joint range of motion, enhance hand proprioception and support hand-eye coordination. Height-Adjustable Design The working platform can be adjusted to different heights according to the helps maintain a comfortable training posture, improves accessibility and patient's body height, wheelchair position or therapist's requirements. This allows the device to be used by a wider range of patients. Product features • Precise resistance regulation • Comprehensive function training device • Humanized design • High-efficiency training modes • Height-adjustable working platform www.rehax.in",
+    "source_label": "ERGO.pdf",
+    "source_path": "raw/product_docs/ERGO.pdf",
+    "source_location": "page 4",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:f95dcc8e44f6b5229419:5:1",
+    "text": "PRODUCT ERGO LIFT",
+    "source_label": "ERGO.pdf",
+    "source_path": "raw/product_docs/ERGO.pdf",
+    "source_location": "page 5",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:f95dcc8e44f6b5229419:6:1",
+    "text": "PRODUCT ERGO VISION",
+    "source_label": "ERGO.pdf",
+    "source_path": "raw/product_docs/ERGO.pdf",
+    "source_location": "page 6",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:f95dcc8e44f6b5229419:7:1",
+    "text": "Product Principle including flexion, extension, rotation, grasping, pinching and other coordinated The device uses mechanical structures to provide upper-limb functional training, of motion, enhance hand proprioception and support hand-eye coordination. movements. It helps improve muscle strength and endurance, increase joint range In this version, the integrated screen-based system also allows patients to perform interactive training through visual game tasks, improving participation, motivation and training engagement. Product features • Precise resistance regulation • Comprehensive function training device • Humanized design • High-efficiency training modes • Height-adjustable working platform • Interactive screen-based game training training combined with interactive visual feedback and game-based rehabilitation. It is also suitable for patients who benefit from repetitive upper-limb functional www.rehax.in",
+    "source_label": "ERGO.pdf",
+    "source_path": "raw/product_docs/ERGO.pdf",
+    "source_location": "page 7",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:f95dcc8e44f6b5229419:8:1",
+    "text": "Interactive Game Training Application Scope stroke, SCI, cerebrovascular disease, rheumatoid arthritis, osteoarthritis, hand Suitable for rehabilitation training of patients with hand dysfunction caused by fractures, postoperative conditions, restricted joint movement and hand muscle weakness. during rehabilitation training. Designed with an ergonomic structure to improve comfort, usability and safety Interactive Game Training Equipped with screen-based game functions that allow patients to perform training therapy participation. through visual and interactive activities, improving motivation, engagement and 1250 SCORE Balloon Pop • 00:45 TIME SCORE * Pinch to Pick : * LEVEL 2 LEVEL 3 940 • 00:54 PROGRESS 60% PROGRESS 65% +50 15 Reach and pop the balloons as they float up 18 B Use in here to pick up each hem. II PAUSE 1680 SCORE Fish Catch: • Catch the fish to score points! - • 00:46 SCORE PROGRESS LEVEL Z 1120 ** Maze Tracing * - Trace the path from START to FINISH! - © 00:47 56% PROGRESS 60% START $ 12 TARGET Catch the fish using smooth. controlled mov Il PAUSE BEST SCORE (FINISH 1450 race the path from START to FINIS II PAUSI The combination of physical training and interactive visual tasks makes rehabilitation more engaging and goal-oriented. Game-based activities encourage throughout the therapy session, helping reduce the monotony of conventional patients to repeat movements, maintain attention and actively participate rehabilitation exercises. www.rehax.in",
+    "source_label": "ERGO.pdf",
+    "source_path": "raw/product_docs/ERGO.pdf",
+    "source_location": "page 8",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:f95dcc8e44f6b5229419:9:1",
+    "text": "training finger movement, grip and pinch strength, wrist flexion and extension, The multifunctional OT table provides 12 upper-limb rehabilitation activities for mechanical attachments allow patients to perform repetitive, task-specific forearm rotation, grasp control and hand-eye coordination. Its interchangeable joint mobility, muscle strength, endurance and fine motor control. exercises with supported positioning and adjustable resistance, helping improve www.rehax.in",
+    "source_label": "ERGO.pdf",
+    "source_path": "raw/product_docs/ERGO.pdf",
+    "source_location": "page 9",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:f95dcc8e44f6b5229419:12:1",
+    "text": "Contact Us Mobile No: 9866924411 Email: hello@rehax.in",
+    "source_label": "ERGO.pdf",
+    "source_path": "raw/product_docs/ERGO.pdf",
+    "source_location": "page 12",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:db9b60cebc80b6febcca:1:1",
+    "text": "ReHAX BALANCE FUNCTION MOVA TRAINING & EVALUATION SYSTEM",
+    "source_label": "MOVA.pdf",
+    "source_path": "raw/product_docs/MOVA.pdf",
+    "source_location": "page 1",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:db9b60cebc80b6febcca:2:1",
+    "text": "Product Components frame for postural control and balance Trainer Mova is a dynamic standing Suitable for all patients, even those training in a fall-safe environment. in clinics and at home. unable to stand. Designed for daily use and walking are based on complex Static and dynamic balance in standing neuronal and muscular activities. These achieved through task-oriented training activities can only be successfully at the individual's performance limit. • Support Frame • Pelvic Support • Foot platform • Suspension System www.rehax.in",
+    "source_label": "MOVA.pdf",
+    "source_path": "raw/product_docs/MOVA.pdf",
+    "source_location": "page 2",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:db9b60cebc80b6febcca:3:1",
+    "text": "Core System Components UPPER-BODY SUPPORT FRAME PELVIC SUPPORT SYSTEM ADJUSTABLE FOOT PLATFORM SUSPENSION SYSTEM The patented dynamic balance trainer Mova also enables people with lack of trunk control to train core stability and active weight shifting. oriented training with biofeedback and therapeutic With the Mova, it is possible to perform advanced task- gaming in a range of standing positions. The targeted stepping training supports motor skills with external focus and is an optimal preparation for learning to walk again. www.rehax.in",
+    "source_label": "MOVA.pdf",
+    "source_path": "raw/product_docs/MOVA.pdf",
+    "source_location": "page 3",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:db9b60cebc80b6febcca:4:1",
+    "text": "TRAINER ST BALANCING EFFECTIVE CONVINCING UNIQUE • Static postural control - Balancing of the body's • Anticipatory postural control - Shifting the center center of mass over the support surface of mass away from the body's centre in all ability to react to unanticipated interruptions directions Reactive postural control - Training the • Dual Task - Standing under the influence of gravity while simultaneously completing motor and • Muscle power - Strength training in connection cognitive tasks important aspect of fall prevention with the training of the postural control as an www.rehax.in",
+    "source_label": "MOVA.pdf",
+    "source_path": "raw/product_docs/MOVA.pdf",
+    "source_location": "page 4",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:db9b60cebc80b6febcca:5:1",
+    "text": "ANDING & make it possible for them to concentrate on the Trainers relieve therapists in their daily workload and important aspects of the therapy Trainers are suitable for all patient groups and rehabilitation in a standing position without additional enable safe training in every phase of the support levels with external focus, high repetitions and direct Task oriented training at individual, patient ability feedback training with exact training control and evaluation Trainers enable unique standing and balance www.rehax.in",
+    "source_label": "MOVA.pdf",
+    "source_path": "raw/product_docs/MOVA.pdf",
+    "source_location": "page 5",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:db9b60cebc80b6febcca:6:1",
+    "text": "Suitable for users with • Minimum Height: 53 in. (135 cm) • Maximum Height: 78 in. (200 cm) • Maximum Weight: 309 Ibs. (140 kg) www.rehax.in",
+    "source_label": "MOVA.pdf",
+    "source_path": "raw/product_docs/MOVA.pdf",
+    "source_location": "page 6",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:db9b60cebc80b6febcca:7:1",
+    "text": "Setting Dynamic Standing Function 2 • Position 2 = dynamic standing function enabled with full range of movement (up • Position 1 = dynamic standing function enabled with limited range of movement to 11° • Position 0 = dynamic standing function disabled (up to 6°) Spring Resistance Settings Set spring resistance to fit the user's activity, size, and weight T • Set release lever N to O. • Use lever (see T) on balance unit to set • / Down = low spring resistance spring resistance. • T Up = high spring resistance • Assure that spring resistance is set to the • Make sure that release lever latches. same level on both sides www.rehax.in",
+    "source_label": "MOVA.pdf",
+    "source_path": "raw/product_docs/MOVA.pdf",
+    "source_location": "page 7",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:db9b60cebc80b6febcca:8:1",
+    "text": "Balance training has never been easier and more versatile. www.rehax.in",
+    "source_label": "MOVA.pdf",
+    "source_path": "raw/product_docs/MOVA.pdf",
+    "source_location": "page 8",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:db9b60cebc80b6febcca:9:1",
+    "text": "Features you'll love Quick and easy setup 3 minutes, easy to move device, Quick and easy setup in less than with tool-free adjustability. Dynamic balance unit Trains static, anticipatory, reactive weight-shifting, object pick-up and postural control for weight-bearing, core strengthening. Fall-safe design with pelvic support, knee support, Provides a fall-safe environment, forefoot and systems. heel securing www.rehax.in",
+    "source_label": "MOVA.pdf",
+    "source_path": "raw/product_docs/MOVA.pdf",
+    "source_location": "page 9",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:db9b60cebc80b6febcca:10:1",
+    "text": "INTERACTIVE L MOVA PRO DYNAMIC BALANCE TRAINING AFET 01:45 Assessment Training Gaming ReHAX-soft® for standing & balancing developments. With the software, the saving, documentation and evaluation of all training data is ReHAX-soft enables task oriented training with specific interventions according to the latest scientific possible. www.rehax.in",
+    "source_label": "MOVA.pdf",
+    "source_path": "raw/product_docs/MOVA.pdf",
+    "source_location": "page 10",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:db9b60cebc80b6febcca:11:1",
+    "text": "INTUITIVE MOTIVATING VARIABLE THEAT THEMAN * • X Al Auswertung 16.05.16 Lovet: 4 Bewertung Lovet a - Passiver 02.16 02-39 10+ GAMES Static Balance Supports controlled standing activities positioned within the system. Visual while the patient remains securely feedback and interactive tasks help train reaching, coordination, and core stability posture control, weight shifting, in a safe, supported environment. Dynamic Balance movement through the system's Enables guided multidirectional can practise leaning, controlled trunk responsive support mechanism. Patients functional reaching while pelvic, knee, movement, balance recovery, and and foot supports provide stability and reduce the risk of falling www.rehax.in",
+    "source_label": "MOVA.pdf",
+    "source_path": "raw/product_docs/MOVA.pdf",
+    "source_location": "page 11",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:db9b60cebc80b6febcca:12:1",
+    "text": "Step-by-Step Patient Transfer and Training Process 1. Position the Wheelchair Place the wheelchair close to the rehabilitatior platform. Lock the wheelchair and produc system and align the patient with the standing wheels before beginning the transfer. 2. Prepare the Support System Open and adjust the side supports, pelvic support and handrails according to the patient's height and body dimensions. 3. Position the Patient's Feet platforms. Align the heels properly and secure Carefully place both feet on the foot the feet using the available supports or straps. www.rehax.in",
+    "source_label": "MOVA.pdf",
+    "source_path": "raw/product_docs/MOVA.pdf",
+    "source_location": "page 12",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:db9b60cebc80b6febcca:13:1",
+    "text": "4. Assist the Patient to Stand With the therapist supporting the patient the patient from the wheelchair into an from the side or behind, gradually assist upright standing position Supports 5. Secure the Pelvic and Body Adjust and secure the pelvic support, side correct posture and prevent unwanted pads and upper support structure to maintain movement. 6. Confirm Stable Standing Carefully place both feet on the foot secure the feet using the available platforms. Align the heels properly and supports or straps. www.rehax.in",
+    "source_label": "MOVA.pdf",
+    "source_path": "raw/product_docs/MOVA.pdf",
+    "source_location": "page 13",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:db9b60cebc80b6febcca:16:1",
+    "text": "Contact Us Mobile No: 9866924411 Email: hello@rehax.in",
+    "source_label": "MOVA.pdf",
+    "source_path": "raw/product_docs/MOVA.pdf",
+    "source_location": "page 16",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:a1e20219667c67e33650:1:1",
+    "text": "ReHAX SITTING REVA REHABILITATION SYSTEM",
+    "source_label": "REVA.pdf",
+    "source_path": "raw/product_docs/REVA.pdf",
+    "source_location": "page 1",
+    "source_type": "product_pdf_ocr"
+  },
+  {
     "id": "product_doc:a1e20219667c67e33650:2:1",
-    "text": "PRODUCT REVA",
+    "text": "PRODUCT REVA Upright Arm and Leg Rehabilitation Trainer The active passive cycle is intended for patients who can sit in a chair or wheelchair and participate in rehabilitation in a therapy room, rehabilitation gym or outpatient setting. Its coordinated whole-body exercise, bilateral movement practice, endurance training and main advantage is that it can train the arms and legs simultaneously, making it suitable for general physical reconditioning. Its main differentiator is simultaneous upper- and lower-limb cycling. This allows the therapist to work on coordinated arm-leg movement, cardiovascular conditioning and whole- body activity in a single session. www.rehax.in",
     "source_label": "REVA.pdf",
     "source_path": "raw/product_docs/REVA.pdf",
     "source_location": "page 2",
-    "source_type": "product_pdf"
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:a1e20219667c67e33650:3:1",
+    "text": "Specification REVA Training mode Isokinetic mode. Arm mode, Passive mode, Assisting mode, simultaneously Arm and leg exercise YES No. of Games 6 Speed regulation 1~60 r/min Resistance level 0-20 Gear Preset a therapy duration 1~60 min Spasticity Level 1~6 Gear Regulation of motor power High-Mid-Low Reversing time 0-30 min Protection Functions Overspeed protection, RPM setting too large Spasm protection, Emergency stop protection, reminder. Symmetry display Numerical percentage chart. www.rehax.in",
+    "source_label": "REVA.pdf",
+    "source_path": "raw/product_docs/REVA.pdf",
+    "source_location": "page 3",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:a1e20219667c67e33650:4:1",
+    "text": "Arm and Leg Rehabilitation Trainer participate in rehabilitation in a therapy room, rehabilitation gym or outpatient The REVA is intended for patients who can sit in a chair or wheelchair and making it suitable for coordinated whole-body exercise, bilateral movement setting. Its main advantage is that it can train the arms and legs simultaneously, practice, endurance training and general physical reconditioning. Safety and positioning securely, with the pedals and handles The patient should be seated adjusted for comfortable posture. may be needed for patients with poor Additional trunk or pelvic support sitting balance. who have moved beyond bedside The system is suitable for patients standing or walking exercises. It rehabilitation but are not yet ready for provides safe, controlled training while seated.. www.rehax.in",
+    "source_label": "REVA.pdf",
+    "source_path": "raw/product_docs/REVA.pdf",
+    "source_location": "page 4",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:a1e20219667c67e33650:5:1",
+    "text": "Specification SUPA Training mode Active mode, Passive mode, Assisting mode, Isokinetic mode. simultaneously Arm and leg exercise NO No. of Games 6 Speed regulation 1~60 r/min Resistance level 0-20 Gear Preset a therapy duration 1~60 min Spasticity Level 1~6 Gear Regulation of motor power High-Mid-Low Reversing time 0-30 min Protection Functions Overspeed protection, RPM setting too large Spasm protection, Emergency stop protection, reminder. Symmetry display Numerical percentage chart. www.rehax.in",
+    "source_label": "REVA.pdf",
+    "source_path": "raw/product_docs/REVA.pdf",
+    "source_location": "page 5",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:a1e20219667c67e33650:8:1",
+    "text": "Contact Us Mobile No: 9866924411 Email: hello@rehax.in",
+    "source_label": "REVA.pdf",
+    "source_path": "raw/product_docs/REVA.pdf",
+    "source_location": "page 8",
+    "source_type": "product_pdf_ocr"
   },
   {
     "id": "product_doc:ab44b2a3350738baa4aa:1:1",
@@ -81,51 +321,75 @@
   },
   {
     "id": "product_doc:ab44b2a3350738baa4aa:5:1",
-    "text": "INTELLIGENT SPACE DESIGN CLINICAL EFFICIENCY BETTER PATIENT EXPERIENCE MODULAR REHABILITATION EQUIPMENT SCALABLE INFRASTRUCTU RE The ReHAX Ecosystem One Investment. Multiple Recovery Possibilities. Core Pillars Instead of selling standalone equipment... ReHAX creates modular rehabilitation ecosystems where every product is designed to support multiple recovery stages. This enables hospitals to deliver comprehensive rehabilitation programs without repeatedly investing in new infrastructure.",
+    "text": "The ReHAX Ecosystem One Investment. Multiple Recovery Possibilities. Instead of selling standalone equipment... Lying Sitting Standing Assisted Walking Walking Aid Independent ReHAX creates modular rehabilitation Early rest ecosystems where every product is and support Building core stability Gaining strength and balance Relearning mobility more connicence More support, Walking Advanced Mobility independence Regaining Moving forward with strength stages. designed to support multiple recovery This enables hospitals to deliver without repeatedly investing in new comprehensive rehabilitation programs infrastructure. Core Pillars supa SPACE DESIGN INTELLIGENT REHABILITATION MODULAR SCALABLE Robowalker EQUIPMENT INFRASTRUCTU RE robomill Mova EFFICIENCY CLINICAL BETTER PATIENT zevya EXPERIENCE zevya-c",
     "source_label": "ReHAX Medanta.pdf",
     "source_path": "raw/product_docs/ReHAX Medanta.pdf",
     "source_location": "page 5",
-    "source_type": "product_pdf"
+    "source_type": "product_pdf_ocr"
   },
   {
     "id": "product_doc:ab44b2a3350738baa4aa:6:1",
-    "text": "A Smarter Investment for Every Rehabilitation Center",
+    "text": "A Smarter Investment for Every Rehabilitation Center medanta •• l",
     "source_label": "ReHAX Medanta.pdf",
     "source_path": "raw/product_docs/ReHAX Medanta.pdf",
     "source_location": "page 6",
-    "source_type": "product_pdf"
+    "source_type": "product_pdf_ocr"
   },
   {
     "id": "product_doc:ab44b2a3350738baa4aa:7:1",
-    "text": "Instead of asking... ReHAX helps hospitals ask... ReHAX transforms rehabilitation planning from procurement decisions into outcome driven space optimization \"How can every square foot generate better recovery outcomes?\"\"Which equipment should we buy?\" D e s i g n T h a t D e l i v e r s C l i n i c a l V a l u e a n d B u s i n e s s V a l u e",
+    "text": "ReHAX transforms rehabilitation planning from procurement decisions into outcome driven space optimization Instead of asking... ReHAX helps hospitals ask... \"Which equipment should we buy?\" \"How can every square foot generate better recovery outcomes?\" ASSESSMENT ZONE STATIONS THERAPY ROBOTIC REHAB El Treadmill PURCHASE ORDER Exercise Bike Ultrasound VENDOR Electrical Stimulator BALANCE & FUNCTION TRAINING THERAPIST PATIENT EDUCATION BUY & LOUNGE Design That Delivers Clinical Value and Business Value",
     "source_label": "ReHAX Medanta.pdf",
     "source_path": "raw/product_docs/ReHAX Medanta.pdf",
     "source_location": "page 7",
-    "source_type": "product_pdf"
+    "source_type": "product_pdf_ocr"
   },
   {
     "id": "product_doc:ab44b2a3350738baa4aa:8:1",
-    "text": "RoboMill SitStand Zero Gravity Tredmill OT Table Active Passive Cycle Mova Zevya",
+    "text": "ReHAX 10т1рm) To & HeaD Space! RoboMill SitStand Zero Gravity Tredmill OT Table Active Passive Cycle Mova Zevya",
     "source_label": "ReHAX Medanta.pdf",
     "source_path": "raw/product_docs/ReHAX Medanta.pdf",
     "source_location": "page 8",
-    "source_type": "product_pdf"
+    "source_type": "product_pdf_ocr"
   },
   {
     "id": "product_doc:ab44b2a3350738baa4aa:9:1",
-    "text": "Zevya C RoboWalker",
+    "text": "meDanTa Zevya C RoboWalker",
     "source_label": "ReHAX Medanta.pdf",
     "source_path": "raw/product_docs/ReHAX Medanta.pdf",
     "source_location": "page 9",
-    "source_type": "product_pdf"
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:ab44b2a3350738baa4aa:10:1",
+    "text": "meDanTa",
+    "source_label": "ReHAX Medanta.pdf",
+    "source_path": "raw/product_docs/ReHAX Medanta.pdf",
+    "source_location": "page 10",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:ab44b2a3350738baa4aa:11:1",
+    "text": "ReHAX",
+    "source_label": "ReHAX Medanta.pdf",
+    "source_path": "raw/product_docs/ReHAX Medanta.pdf",
+    "source_location": "page 11",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:ab44b2a3350738baa4aa:12:1",
+    "text": "ReHAX ™M Reimagining Physio & Rehab Spaces атерапта ReHAX RehAX™ amedanta",
+    "source_label": "ReHAX Medanta.pdf",
+    "source_path": "raw/product_docs/ReHAX Medanta.pdf",
+    "source_location": "page 12",
+    "source_type": "product_pdf_ocr"
   },
   {
     "id": "product_doc:ab44b2a3350738baa4aa:13:1",
-    "text": "Higher Equipment Utilization Optimized Space Planning Faster Return on Investment Faster Return on Investment Future Ready Infrastructure Better Patient Outcomes Stronger Hospital Positioning Invest Once. Recover Better. Grow Smarter.",
+    "text": "Invest Once. Recover Better. Grow Smarter. ReHAX Higher Optimized Equipment Space Faster Return Faster Return Utilization Planning on Investment on Investment Future Ready Better Patient Stronger Infrastructure Outcomes Hospital Positioning",
     "source_label": "ReHAX Medanta.pdf",
     "source_path": "raw/product_docs/ReHAX Medanta.pdf",
     "source_location": "page 13",
-    "source_type": "product_pdf"
+    "source_type": "product_pdf_ocr"
   },
   {
     "id": "product_doc:ab44b2a3350738baa4aa:14:1",
@@ -136,36 +400,340 @@
     "source_type": "product_pdf"
   },
   {
+    "id": "product_doc:a95d29a57c56324fd3c7:1:1",
+    "text": "ReHAX ELECTRIC LEGS RoBOMILL REHABILITATION TRAINING ROBOT",
+    "source_label": "Robomill.pdf",
+    "source_path": "raw/product_docs/Robomill.pdf",
+    "source_location": "page 1",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:a95d29a57c56324fd3c7:2:1",
+    "text": "RoboMill The RoboMill is presented as a lower-limb training system designed to support exoskeleton rehabilitation and gait- practice, and focused rehabilitation of guided leg movement, repetitive walking individual lower limbs. It can assist based on the user's mobility level, therapists in delivering structured training rehabilitation goals. affected side, functional ability, and RobMill is suitable for rehabilitation programs involving • Neurological Disorders • Brain injury, post-surgical • Inherited Muscle Diseases • Other Lower Limb Functional complications Disorders Power joints: 2 (bilateral hips) On-machine operation method: Rear-mounted for on-machine operation) electric standing stool (no assistance required Unlike conventional treadmill-based robotic gait trainers, RoboMill supports real ground walking, helping patients practice forward movement in a more functional therapy environment. www.rehax.in",
+    "source_label": "Robomill.pdf",
+    "source_path": "raw/product_docs/Robomill.pdf",
+    "source_location": "page 2",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:a95d29a57c56324fd3c7:3:1",
+    "text": "Core System Components weight range ≤100 KG battery life About 8 Hours About 4-6 Charging Hours MOTORIZED JOINTS HANDLE SUPPORT BACK SUPPORT STRAP ANKLE STRAP support the development of lower-limb mobility, muscle activation, Through repetitive and task-oriented practice, RoboMill can joint movement, coordination and walking confidence. It also allows including bilateral gait training or targeted practice for an affected therapists to focus on specific rehabilitation requirements, joint mobility, posture, balance, coordination and endurance. leg. Gait-training programmes generally aim to improve strength, www.rehax.in",
+    "source_label": "Robomill.pdf",
+    "source_path": "raw/product_docs/Robomill.pdf",
+    "source_location": "page 3",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:a95d29a57c56324fd3c7:4:1",
+    "text": "Seated Forward-Leaning Position with the body slightly leaning The patient sits in a lowered position forward. This position supports initial limb loading, and preparation for sitting practice, trunk control, lower- standing. Upright Seated Position straight and both hands holding the The patient sits upright with the back improve seated posture, core support handles. This position helps stability, balance, confidence, and controlled weight-bearing. 8 Easy to Wear, Burden Reduces Caregiver Reverse Gait training practice by coordinating both legs in Supports repetitive and guided walking controlled gait pattern in reverse mode similar to backward walking 8 www.rehax.in",
+    "source_label": "Robomill.pdf",
+    "source_path": "raw/product_docs/Robomill.pdf",
+    "source_location": "page 4",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:a95d29a57c56324fd3c7:5:1",
+    "text": "Training Modes Walking Training Mode Supports repetitive and guided walking controlled gait pattern. It helps improve lower- practice by coordinating both legs in a weight shifting, walking endurance, and limb movement, balance, posture, coordination, and symmetrical walking pattern. confidence while encouraging a more natural Left / Right Leg Training left leg through controlled and repetitive Provides focused rehabilitation support to the movement. It helps improve joint mobility, muscle activation, strength, coordination, and remain stable or move independently according movement control, while the right leg can to the user's training needs. including Continuous Walking Training, RoboMill offers multiple therapy modes Training, Single-Step Training, Walking-in-Place Progressive Gait Training. Passive Rehabilitation, and www.rehax.in",
+    "source_label": "Robomill.pdf",
+    "source_path": "raw/product_docs/Robomill.pdf",
+    "source_location": "page 5",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:a95d29a57c56324fd3c7:6:1",
+    "text": "• 2025 · 10 1 31 D 16E 24 Kin BOTH LEGS LEG LEF LEG RIGHT Q WEAR + SENTE • SEAT LOWER → SETUP LCD Panel - Smart Touch Contro The integrated LCD touch panel provides rehabilitation system. Therapists anc simple and intuitive interface for operating the caregivers can quickly select training modes 0000 and configure operating settings from one adjust the seat position, calibrate the device central display. Multiple Protection The Smart Lift Automatic Lifting Seat is limited mobility, and individuals recovering designed to help elderly users, people with from injury or surgery move safely from a lifting mechanism gently raises and tilts the seated position to standing. Its powered seat forward, reducing the physical effort required to stand up.",
+    "source_label": "Robomill.pdf",
+    "source_path": "raw/product_docs/Robomill.pdf",
+    "source_location": "page 6",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:a95d29a57c56324fd3c7:7:1",
+    "text": "Smart Exoskeleton Robot Seat Smart Lift - Automatic Lifting help elderly users, people with limited mobility, and The Smart Lift Automatic Lifting Seat is designed to individuals recovering from injury or surgery move safely from a seated position to standing. Its the seat forward, reducing the physical effort powered lifting mechanism gently raises and tilts required to stand up. • Smooth and controlled lifting assistance • Supports safer sit-to-stand transfers • Reduces manual effort while standing up • Reduces pressure on the knees, hips, and lower back • Helps prevent falls and loss of balance • Saves time and effort for caregivers • Promotes confidence and independent mobility • Suitable for homes, hospitals, rehabilitation centres, and elderly-care facilities J Product Specifications: Specification Details Specification Details Product Weight 102 KG Product Width 950*855*(1330-1390) mm Product Length Optional Calf bar Length: 400/450/550mm Product Height - Weight Capacity Max loading weight: 120 KG Calf Length Package Size Single package size 83X117X145 cm Gross Weight 141 KG",
+    "source_label": "Robomill.pdf",
+    "source_path": "raw/product_docs/Robomill.pdf",
+    "source_location": "page 7",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:a95d29a57c56324fd3c7:8:1",
+    "text": "End Effector Gait Therapy Body-Weight Support Robomill with Ceiling Rail Integration is an advanced robotic gait rehabilitation assistance with overhead body-weight solution that combines robotic lower-limb support. This setup is designed to provide physiological gait training for patients with safer, more controlled, and more reduced strength, poor balance, limited weight-bearing ability, or fear of falling. Unlike conventional treadmill-based robotic gait trainers, RoboMill Pro supports real ground walking, helping patients practice forward movement in a more functional therapy environment. www.rehax.in",
+    "source_label": "Robomill.pdf",
+    "source_path": "raw/product_docs/Robomill.pdf",
+    "source_location": "page 8",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:a95d29a57c56324fd3c7:9:1",
+    "text": "Core System Components with BACK SUPPORT STRAP ANKLE STRAP HARNESS HOIST WITH RAIL the hip and knee, while the walking frame provides upper-limb The RoboMill robotic exoskeleton assists lower-limb movement at support and forward mobility. The ceiling rail system supports the limbs and improving safety during gait therapy. patient from above using a harness, reducing load on the lower www.rehax.in",
+    "source_label": "Robomill.pdf",
+    "source_path": "raw/product_docs/Robomill.pdf",
+    "source_location": "page 9",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:a95d29a57c56324fd3c7:10:1",
+    "text": "Dynamic Body Weight Support an advanced robotic gait rehabilitation solution with overhead body-weight support. This setup that combines robotic lower-limb assistance is designed to provide safer, more controlled, and more physiological gait training for patients weight-bearing ability, or fear of falling. with reduced strength, poor balance, limited Lower Limbs Robotics The RoboMill is presented as a lower-limb system designed to support guided leg exoskeleton rehabilitation and gait-training focused rehabilitation of individual lower limbs. movement, repetitive walking practice, and It can assist therapists in delivering structured affected training based on the user's mobility level, rehabilitation goals. side, functional ability, and www.rehax.in",
+    "source_label": "Robomill.pdf",
+    "source_path": "raw/product_docs/Robomill.pdf",
+    "source_location": "page 10",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:a95d29a57c56324fd3c7:11:1",
+    "text": "Robotic Gait Therapy with Body-Weight Support offload the patient's body weight while allowing them to practice real overground walking. By integrating RoboMill with a static or dynamic ceiling rail system, clinicians can partially This creates a modular alternative to conventional robotic gait trainers, which commonly Walking recovery depends on repetition, precision, and consistency. Traditional therapy combine a robotic exoskeleton, treadmill, and harness-based body-weight support. often requires significant physical effort from therapists and may vary between sessions. consistent movement patterns that encourage neuroplasticity and improve functional This combination automates gait training with intelligent robotic assistance, delivering outcomes. This combination allows the patient to walk on the ground while receiving The result is a safer and more functional gait training environment, especially for patients Robotic leg assistance + upper-limb frame support + overhead body-weight unloading who are not yet ready to walk independently. www.rehax.in",
+    "source_label": "Robomill.pdf",
+    "source_path": "raw/product_docs/Robomill.pdf",
+    "source_location": "page 11",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:a95d29a57c56324fd3c7:12:1",
+    "text": "Key Features ReHAX™ Weight Support Incremental Body low investment, high returns Why RoboWalk with Ceiling Rail is Different Most conventional robotic gait trainers are fixed systems where the patient walks on a treadmill. RoboWalk with walking on the ground while still receiving robotic Ceiling Rail allows the patient to practice real forward exoskeleton support and overhead unloading. This makes the system more functional, modular, and adaptable for different rehabilitation stages. • Static or dynamic ceiling rail integration • Robotic lower-limb gait assistance • Fall-prevention support • Partial body-weight unloading • Back, side, and front support for patient stability • Overground walking instead of treadmill-only walking • Optional seat for rest and safety • Walking frame for upper-limb support • Adjustable robotic assistance levels J • Supports passive, walking-in-place, active, backward, • Suitable for progressive clinical gait therapy and resistance training modes www.rehax.in",
+    "source_label": "Robomill.pdf",
+    "source_path": "raw/product_docs/Robomill.pdf",
+    "source_location": "page 12",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:a95d29a57c56324fd3c7:13:1",
+    "text": "Physiological Gait Pattern Forget your Expensive end-effectors ReHAx ReHax ReHax ReHAx Gait Recovery Timeline 85 kg Dynamic weight loss 0 kg → Recovery Timeline www.rehax.in",
+    "source_label": "Robomill.pdf",
+    "source_path": "raw/product_docs/Robomill.pdf",
+    "source_location": "page 13",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:a95d29a57c56324fd3c7:14:1",
+    "text": "RoboMill Kids The RoboMill is presented as a lower-limb training system designed to support exoskeleton rehabilitation and gait- practice, and focused rehabilitation of guided leg movement, repetitive walking individual lower limbs. It can assist therapists in delivering structured training HI SANDER based on the user's mobility level, rehabilitation goals. affected side, functional ability, and RoboMill is suitable for rehabilitation programs involving • Neurological Disorders • Brain injury, post-surgical • Inherited Muscle Diseases • Other Lower Limb Functional complications Disorders Power joints: 2 (bilateral hips) electric standing stool (no assistance required On-machine operation method: Rear-mounted for on-machine operation) Unlike conventional treadmill-based robotic gait trainers, RoboMill supports real ground walking, helping patients practice forward movement in a more functional therapy environment. www.rehax.in",
+    "source_label": "Robomill.pdf",
+    "source_path": "raw/product_docs/Robomill.pdf",
+    "source_location": "page 14",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:a95d29a57c56324fd3c7:15:1",
+    "text": "Core System Components weight range ≤100 KG battery life About 8 Hours About 4-6 Charging Hours MOTORIZED JOINTS HANDLE SUPPORT BACK SUPPORT STRAP ANKLE STRAP support the development of lower-limb mobility, muscle activation, Through repetitive and task-oriented practice, RoboMill can joint movement, coordination and walking confidence. It also allows including bilateral gait training or targeted practice for an affected therapists to focus on specific rehabilitation requirements, joint mobility, posture, balance, coordination and endurance. leg. Gait-training programmes generally aim to improve strength, www.rehax.in",
+    "source_label": "Robomill.pdf",
+    "source_path": "raw/product_docs/Robomill.pdf",
+    "source_location": "page 15",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:a95d29a57c56324fd3c7:16:1",
+    "text": "MI SANDER* Seated Forward-Leaning Position with the body slightly leaning The patient sits in a lowered position sitting practice, trunk control, lower- forward. This position supports initial limb loading, and preparation for standing. Upright Seated Position The patient sits upright with the back support handles. This position helps straight and both hands holding the stability, balance, confidence, and improve seated posture, core controlled weight-bearing. www.rehax.in",
+    "source_label": "Robomill.pdf",
+    "source_path": "raw/product_docs/Robomill.pdf",
+    "source_location": "page 16",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:a95d29a57c56324fd3c7:17:1",
+    "text": "Product Specifications: Specification Details Specification Details Product Weight 82 kg Product Width 100 cm Product Length 105 cm Product Height 68 cm Weight Capacity ≤100 kg Calf Length 210-510 mm Package Size Gross Weight 125 kg www.rehax.in",
+    "source_label": "Robomill.pdf",
+    "source_path": "raw/product_docs/Robomill.pdf",
+    "source_location": "page 17",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:a95d29a57c56324fd3c7:20:1",
+    "text": "Contact Us Mobile No: 9866924411 Email: hello@rehax.in",
+    "source_label": "Robomill.pdf",
+    "source_path": "raw/product_docs/Robomill.pdf",
+    "source_location": "page 20",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:48bc56561a5a1903681f:1:1",
+    "text": "ReHAX RehAx' ELECTRIC LEGS ROBOWALKER REHABILITATION TRAINING ROBOT",
+    "source_label": "Robowalker.pdf",
+    "source_path": "raw/product_docs/Robowalker.pdf",
+    "source_location": "page 1",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:48bc56561a5a1903681f:2:1",
+    "text": "RoboWalk RoboWalk is a robotic lower-limb gait safe, repetitive, and progressive walking rehabilitation system designed to support therapy. It combines a powered lower- frame, allowing patients to practice limb exoskeleton with a stable walking standing, stepping, and overground walking under therapist supervision. RoboWalk is suitable for rehabilitation programs involving • Stroke, spinal cord injury, paralysis, ReHAX™ • Neurological disorders, • Traumatic brain injury, • Musculoskeletal impairments/injuries, • Orthopedic trauma, and post- operative lower-limb weakness. knee joint) Power joints: 4 (bilateral hips, electric standing stool (no assistance required On-machine operation method: Rear-mounted for on-machine operation) Unlike conventional treadmill-based robotic gait trainers, RoboWalk supports real ground walking, helping patients practice forward movement in a more functional therapy environment. www.rehax.in",
+    "source_label": "Robowalker.pdf",
+    "source_path": "raw/product_docs/Robowalker.pdf",
+    "source_location": "page 2",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:48bc56561a5a1903681f:3:1",
+    "text": "Core System Components weight range <100kg battery life About 6 Hours Charging About 5 Hours MOTORIZED JOINTS HANDLE SUPPORT SHANK STRAP ANKLE STRAP RoboWalk uses a powered lower-limb robotic exoskeleton that moves parallel to the patient's legs and assists controlled hip and walking frame using the upper limbs for balance and confidence, knee movement during gait training. The patient can hold the while the robotic system supports lower-limb movement. The helping maintain posture, stability, and safety during therapy. A system includes back support, side support, and front support, seat can also be provided for rest, safety, and early-stage training support. www.rehax.in",
+    "source_label": "Robowalker.pdf",
+    "source_path": "raw/product_docs/Robowalker.pdf",
+    "source_location": "page 3",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:48bc56561a5a1903681f:4:1",
+    "text": "Training Modes Recover Passive Training Mode patient. This mode is useful for patients with The robot drives the walking movement for the poor muscle strength or limited voluntary vertical distance the foot is lifted during movement. The step height refers to the walking and is related to hip and knee flexion during the gait cycle. Walking-in-Place Mode movement while remaining in the same The patient performs guided stepping from minimal support to maximum motor position. The assistance level can be adjusted assistance, depending on the patient's ability. Active Training Mode manually adjusted by therapist subjected to The assistance provided by motor can be started with more assistance, with incremental patient lower limbs grade. The therapy can be power, the assistance can be reduced to zero. www.rehax.in",
+    "source_label": "Robowalker.pdf",
+    "source_path": "raw/product_docs/Robowalker.pdf",
+    "source_location": "page 4",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:48bc56561a5a1903681f:5:1",
+    "text": "Resistance/ Fat-Burning Training Mode movement, The robot provides resistance during joint endurance, and controlled weight-bearing supporting strengthening, exercises. Backward Training Mode This mode supports controlled backward stepping, helping train coordination, balance, and lower-limb control. including Passive Training, Walking-in- RoboWalk offers multiple therapy modes and Resistance/Fat-Burning Training, as Place, Active Training, Backward Training, listed in the product manual. www.rehax.in",
+    "source_label": "Robowalker.pdf",
+    "source_path": "raw/product_docs/Robowalker.pdf",
+    "source_location": "page 5",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:48bc56561a5a1903681f:6:1",
+    "text": "Wearing Details locks the wheelchair, moves the legs from the wheelchair to the equipment shoes, and then The user pushes the wheelchair close to the wheelchair cushion close to the equipment stool, moves the hips to the equipment stool. first, and then put on Put on the shoe straps the calf straps. shown in (1) to raise the stool to the position of (2), buckle the belt (3) in the way (4), and continue After the shoes are tied with the calf strap, press and hold the up button of the lifting handle as to rise until the stool pushes the user to a standing position (obese users only need to push the stool closer to fix the user), as shown in (5).Find a flat ground, indoor or outdoor.",
+    "source_label": "Robowalker.pdf",
+    "source_path": "raw/product_docs/Robowalker.pdf",
+    "source_location": "page 6",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:48bc56561a5a1903681f:7:1",
+    "text": "Product Specifications: WAL-D1 WAL-D2 WAL-D1 WAL-D2 Size (cm) 80*100*120 80*100*130 battery life > 6 hours Weight (Kg) = 120kg Charging time < 5 hours color White + Black Functional mode 5 types Battery capacity 21Ah Nominal voltage 21.6Vdc Applicable people Product model Experience the optimal height range Weight range Age reference WAL-D1 150~170cm WAL-D2 170~190cm ≤ 100 kg responsible for their own 18-70 years old, and be operation and understand safety instructions",
+    "source_label": "Robowalker.pdf",
+    "source_path": "raw/product_docs/Robowalker.pdf",
+    "source_location": "page 7",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:48bc56561a5a1903681f:8:1",
+    "text": "Robotic Gait Therapy with Body-Weight Support Integration is an advanced robotic RoboWalk with Ceiling Rail combines robotic lower-limb gait rehabilitation solution that assistance with overhead body- designed to provide safer, more weight support. This setup is controlled, and more physiological reduced strength, poor balance, gait training for patients with limited weight-bearing ability, or fear of falling. Unlike conventional treadmill-based robotic gait trainers, forward movement in a more functional therapy environment. RoboWalk supports real ground walking, helping patients practice www.rehax.in",
+    "source_label": "Robowalker.pdf",
+    "source_path": "raw/product_docs/Robowalker.pdf",
+    "source_location": "page 8",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:48bc56561a5a1903681f:9:1",
+    "text": "Core System Components MOTORIZED JOINTS HANDLE SUPPORT HARNESS HOIST WITH RAIL the hip and knee, while the walking frame provides upper-limb The RoboWalk robotic exoskeleton assists lower-limb movement at support and forward mobility. The ceiling rail system supports the and improving safety during gait therapy. patient from above using a harness, reducing load on the lower limbs www.rehax.in",
+    "source_label": "Robowalker.pdf",
+    "source_path": "raw/product_docs/Robowalker.pdf",
+    "source_location": "page 9",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:48bc56561a5a1903681f:10:1",
+    "text": "Dynamic Body Weight Support that combines robotic lower-limb assistance An advanced robotic gait rehabilitation solution with overhead body-weight support. This setup is designed to provide safer, more controlled, with reduced strength, poor balance, limited and more physiological gait training for patients weight-bearing ability, or fear of falling. Lower Limbs Robotics Lower-limb gait rehabilitation system designed to support safe, repetitive, and progressive walking therapy. It combines a powered lower- limb exoskeleton with a stable walking frame, stepping, and overground walking under allowing patients to practice standing, therapist supervision. ReHAX* www.rehax.in",
+    "source_label": "Robowalker.pdf",
+    "source_path": "raw/product_docs/Robowalker.pdf",
+    "source_location": "page 10",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:48bc56561a5a1903681f:11:1",
+    "text": "Robotic Gait Therapy with Body-Weight Support partially offload the patient's body weight while allowing them to practice real overground By integrating RoboWalk with a static or dynamic ceiling rail system, clinicians can walking. This creates a modular alternative to conventional robotic gait trainers, which support. commonly combine a robotic exoskeleton, treadmill, and harness-based body-weight This combination allows the patient to walk on the ground while receiving Robotic leg assistance + upper-limb frame support + overhead body-weight unloading who are not yet ready to walk independently. The result is a safer and more functional gait training environment, especially for patients www.rehax.in",
+    "source_label": "Robowalker.pdf",
+    "source_path": "raw/product_docs/Robowalker.pdf",
+    "source_location": "page 11",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:48bc56561a5a1903681f:12:1",
+    "text": "Key Features ReHAX™™ Incremental Body Weight Support low investment, high returns Why RoboWalk with Ceiling Rail is Different Most conventional robotic gait trainers are fixed systems Ceiling Rail allows the patient to practice real forward where the patient walks on a treadmill. RoboWalk with walking on the ground while still receiving robotic exoskeleton support and overhead unloading. This makes the system more functional, modular, and adaptable for different rehabilitation stages. • Static or dynamic ceiling rail integration • Robotic lower-limb gait assistance • Fall-prevention support • Partial body-weight unloading • Back, side, and front support for patient stability • Overground walking instead of treadmill-only walking • Walking frame for upper-limb support • Adjustable robotic assistance levels • Optional seat for rest and safety • Supports passive, walking-in-place, active, backward, • Suitable for progressive clinical gait therapy and resistance training modes www.rehax.in",
+    "source_label": "Robowalker.pdf",
+    "source_path": "raw/product_docs/Robowalker.pdf",
+    "source_location": "page 12",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:48bc56561a5a1903681f:13:1",
+    "text": "Physiological Gait Pattern Forget your Expensive Gait Trainers ReHax ReHAx ReHAX RehAx Gait Recovery Timeline 85 kg Dynamic weight loss 0 Kg → Recovery Timeline www.rehax.in",
+    "source_label": "Robowalker.pdf",
+    "source_path": "raw/product_docs/Robowalker.pdf",
+    "source_location": "page 13",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:48bc56561a5a1903681f:14:1",
+    "text": "Applications Stroke rehabilitation Spinal cord injury rehabilitation Paralysis recovery Neurological rehabilitation Musculoskeletal impairment/injury rehabilitation Traumatic brain injury rehabilitation www.rehax.in",
+    "source_label": "Robowalker.pdf",
+    "source_path": "raw/product_docs/Robowalker.pdf",
+    "source_location": "page 14",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:48bc56561a5a1903681f:16:1",
+    "text": "Contact Us Mobile No: 9866924411 Email: hello@rehax.in",
+    "source_label": "Robowalker.pdf",
+    "source_path": "raw/product_docs/Robowalker.pdf",
+    "source_location": "page 16",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:2fd8b3d5d77bf9ad8314:1:1",
+    "text": "ReHAX RECOVE REGAIN. RISE. RESTORATION MOVEMENT IS BEDSIDE SUPA REHABILITATION TRAINER",
+    "source_label": "SUPA.pdf",
+    "source_path": "raw/product_docs/SUPA.pdf",
+    "source_location": "page 1",
+    "source_type": "product_pdf_ocr"
+  },
+  {
     "id": "product_doc:2fd8b3d5d77bf9ad8314:2:1",
-    "text": "PRODUCT SUPA",
+    "text": "PRODUCT SUPA RECOVER. REGAIN. RISE. RESTORATION MOVEMENT IS Bedside/Supine Rehabilitation Trainer transfer to a conventional exercise chair. Its adjustable horizontal arm allows the training The SUPA is designed primarily for patients who must remain in bed or cannot safely stage, bedside and supine rehabilitation, particularly for severely weak, postoperative, unit to be positioned over or beside a hospital bed. It is therefore more suitable for early- critically ill or highly dependent patients. Its main differentiator is the bedside positioning system. Rehabilitation can begin while the patient remains lying or semi-reclined in bed, reducing the need for transfers and enabling earlier lower- or upper-limb movement. www.rehax.in",
     "source_label": "SUPA.pdf",
     "source_path": "raw/product_docs/SUPA.pdf",
     "source_location": "page 2",
-    "source_type": "product_pdf"
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:2fd8b3d5d77bf9ad8314:3:1",
+    "text": "Specification SUPA Training mode Active mode, Passive mode, Assisting mode, Isokinetic mode. simultaneously Arm and leg exercise NO No. of Games 6 Speed regulation 1~60 r/min Resistance level 0-20 Gear Preset a therapy duration 1~60 min Spasticity Level 1~6 Gear Regulation of motor power High-Mid-Low Reversing time 0-30 min Protection Functions Overspeed protection, RPM setting too large Spasm protection, Emergency stop protection, reminder. Symmetry display Numerical percentage chart. www.rehax.in",
+    "source_label": "SUPA.pdf",
+    "source_path": "raw/product_docs/SUPA.pdf",
+    "source_location": "page 3",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:2fd8b3d5d77bf9ad8314:4:1",
+    "text": "Leg Beside the Bed Rehabilitation Trainer rehabilitation therapy for patients recovering from neurological, orthopedic, and Designed to provide intelligent active, passive, assisted, and isokinetic musculoskeletal conditions. RECOVERY MOVEMENT INDEPENDENCE Peter any for Lower Limb Recovery Advanced Motorized Rehabilitation Platform that enables safe and progressive lower limb therapy for patients in ICU, acute The Supine cycle Rehabilitation Trainer is a clinically designed rehabilitation system Its intelligent motor-assisted training, adaptive resistance control, and real-time cases improving treatment efficiency and patient engagement. patient monitoring help therapists deliver personalized rehabilitation while REHARILITATION MOBILITY INDEPENDENCE RECOVERY www.rehax.in",
+    "source_label": "SUPA.pdf",
+    "source_path": "raw/product_docs/SUPA.pdf",
+    "source_location": "page 4",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:2fd8b3d5d77bf9ad8314:5:1",
+    "text": "Suitable Clinical Support Stroke rehabilitation Spinal cord injury rehabilitation Joint Dysfunction Neurological rehabilitation Musculoskeletal impairment Traumatic brain injury rehabilitation www.rehax.in",
+    "source_label": "SUPA.pdf",
+    "source_path": "raw/product_docs/SUPA.pdf",
+    "source_location": "page 5",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:2fd8b3d5d77bf9ad8314:8:1",
+    "text": "Contact Us Mobile No: 9866924411 Email: hello@rehax.in",
+    "source_label": "SUPA.pdf",
+    "source_path": "raw/product_docs/SUPA.pdf",
+    "source_location": "page 8",
+    "source_type": "product_pdf_ocr"
   },
   {
     "id": "product_doc:a75de7074f55477ce2f9:1:1",
-    "text": "OPERATIONS WITH STAND-EZ: FLEXMOTIV PATIENT HANDLING DEVICES AND MOBILITY AIDS Stand-EZ is primarily a sit to stand device used to make the patient stand by providing minimal support allowing for opportunities to strengthen trunk and arm muscles. It also allows patients to move around in their environment while standing. WHAT IS STAND-EZ? Transfer between two seated postures. E.g. Seated on bed to wheelchair or wheelchair to toilet seat vice-versa Sitting to standing position for clinical benefits and inspection. TRANSFERING STANDING WWW.GOFLEXMO.COM",
+    "text": "•FLEXMO FLEXMOTIV PATIENT HANDLING DEVICES AND MOBILITY AIDS WHAT IS STAND-EZ? to make the patient stand by providing minimal Stand-EZ is primarily a sit to stand device used trunk and arm muscles. It also allows patients to support allowing for opportunities to strengthen move around in their environment while standing. OPERATIONS WITH STAND-EZ: • Transfer between two seated postures. E.g. Seated on bed to wheelchair or wheelchair to toilet seat vice-versa • Sitting to standing position for clinical benefits and inspection. TRANSFERING STANDING WWW.GOFLEXMO.COM",
     "source_label": "Standing Device.pdf",
     "source_path": "raw/product_docs/Standing Device.pdf",
     "source_location": "page 1",
-    "source_type": "product_pdf"
+    "source_type": "product_pdf_ocr"
   },
   {
     "id": "product_doc:a75de7074f55477ce2f9:2:1",
-    "text": "THE PROBLEMS WITH MANUAL HANDLING: Due to lack of hospital staff and training provided, most of them mishandle the patients. Hospital staff handling patient’s technique can tend to lift the patient rather than performing a weight transfer because of insufficient knowledge transfer. Reduction in risk of back or shoulder over exertion injury Reduction in back pain, neck and joint soreness and muscle fatigue Reduction in chronic discomfort Bone density maintenance Improvement in muscle strength and posture Reduction in pressure ulcers Better bladder and bowel function leading to efficient lower digestion system, reducing constipation Reduction in urinary tract infection and kidney stones formation Heart and lung health by better blood circulation Elimination of contagious diseases. CLINICAL BENEFITS OF PATIENTS: WWW.GOFLEXMO.COM",
+    "text": "THE PROBLEMS WITH MANUAL HANDLING: Due to lack of hospital staff and training provided, most of them staff handling patient's mishandle the patients. Hospital technique can tend to lift the weight transfer because of patient rather than performing a insufficient knowledge transfer. CLINICAL BENEFITS OF PATIENTS: • Reduction in risk of back or shoulder over exertion injury • Reduction in back pain, neck and joint soreness and • Reduction in chronic discomfort muscle fatigue • Bone density maintenance • Reduction in pressure ulcers • Improvement in muscle strength and posture • Better bladder and bowel function leading to efficient • Reduction in urinary tract infection and kidney stones lower digestion system, reducing constipation formation • Heart and lung health by better blood circulation • Elimination of contagious diseases. WWW.GOFLEXMO.COM",
     "source_label": "Standing Device.pdf",
     "source_path": "raw/product_docs/Standing Device.pdf",
     "source_location": "page 2",
-    "source_type": "product_pdf"
+    "source_type": "product_pdf_ocr"
   },
   {
     "id": "product_doc:3b56d35a80b249449cbd:1:1",
-    "text": "Zero Gravity Treadmill Clinical Applications & Rehabilitation Protocols Zero gravity treadmill technology represents a paradigm shift in rehabilitation medicine, utilizing differential air pressure to reduce body weight during ambulation. This evidence-based modality enables clinicians to safely progress patients through early mobilization while minimizing stress on healing tissues and compromised cardiovascular systems. POST-OPERATIVE CARDIAC ARTHRITIS NEUROLOGICAL",
+    "text": "Zero Gravity Treadmill Clinical Applications & Rehabilitation Protocols Zero gravity treadmill technology represents a paradigm shift in rehabilitation medicine, utilizing differential air pressure to RUN UN THE reduce body weight during ambulation. This evidence-based MOON modality enables clinicians to safely progress patients through early mobilization while minimizing stress on healing tissues and compromised cardiovascular systems. POST-OPERATIVE CARDIAC ARTHRITIS NEUROLOGICAL",
     "source_label": "Zero-Gravity-Treadmill.pdf",
     "source_path": "raw/product_docs/Zero-Gravity-Treadmill.pdf",
     "source_location": "page 1",
-    "source_type": "product_pdf"
+    "source_type": "product_pdf_ocr"
   },
   {
     "id": "product_doc:3b56d35a80b249449cbd:2:1",
@@ -177,74 +745,250 @@
   },
   {
     "id": "product_doc:3b56d35a80b249449cbd:3:1",
-    "text": "Post-Operative & Cardiac Rehabilitation Protocols Evidence-based protocols demonstrate significant functional improvements when zero gravity treadmill interventions are implemented systematically. These standardized approaches allow clinicians to objectively measure progress while adjusting body weight support parameters based on patient tolerance and healing timelines. Post-Operative (ACL/TKA) Weeks 1-3: Early Loading Phase Body weight support: 50% BW during ambulation Primary focus: Gait pattern normalization, avoiding compensatory movements Clinical outcomes: Increased range of motion (ROM), decreased pain scores, quadriceps activation restoration Frequency: 3-5 sessions weekly, 15-20 minutes per session Weeks 6-10: Running Return Phase Body weight support: Progressed to 60-75% BW Activity progression: Walk-jog intervals, controlled acceleration drills Clinical outcomes: Enhanced endurance capacity, improved lower extremity strength, advanced gait analytics demonstrating symmetry Objective measures: Functional hop testing, isokinetic strength assessment Cardiac Rehabilitation Phase 1-2: Early Conditioning Protocol Duration: 45-60 minutes per session Frequency: 3 sessions weekly over 8-10 weeks Physiological adaptations: VO₂ improvements of 10-15%, increased cardiac output, improved stroke volume Monitoring parameters: Heart rate response, perceived exertion (RPE), ECG telemetry when indicated Stress Testing Safe Pathway Application: Reduced weight-bearing protocols for post-MI patients requiring functional assessment Clinical benefits: Decreased orthopedic stress during cardiac stress testing, safer maximal effort tolerance, improved aerobic fitness markers Safety profile: Reduced fall risk compared to conventional treadmill testing, controlled loading for deconditioned patients",
+    "text": "Post-Operative & Cardiac Rehabilitation Protocols Evidence-based protocols demonstrate significant functional improvements when zero gravity treadmill interventions are implemented systematically. These standardized approaches allow clinicians to objectively measure progress while adjusting body weight support parameters based on patient tolerance and healing timelines. Post-Operative (ACL/KA) Cardiac Rehabilitation Weeks 1-3: Early Loading Phase Phase 1-2: Early Conditioning Protocol • Body weight support: 50% BW during ambulation Duration: 45-60 minutes per session • Primary focus: Gait pattern normalization, avoiding compensatory • Frequency: 3 sessions weekly over 8-10 weeks movements • Physiological adaptations: VO2 improvements of 10-15%, increased • Clinical outcomes: Increased range of motion (ROM), decreased pain cardiac output, improved stroke volume scores, quadriceps activation restoration • Monitoring parameters: Heart rate response, perceived exertion (RPE), • Frequency: 3-5 sessions weekly, 15-20 minutes per session ECG telemetry when indicated Weeks 6-10: Running Return Phase Stress Testing Safe Pathway • Body weight support: Progressed to 60-75% BW • Application: Reduced weight-bearing protocols for post-MI patients • Activity progression: Walk-jog intervals, controlled acceleration drills requiring functional assessment • Clinical outcomes: Enhanced endurance capacity, improved lower • Clinical benefits: Decreased orthopedic stress during cardiac stress extremity strength, advanced gait analytics demonstrating symmetry testing, safer maximal effort tolerance, improved aerobic fitness markers • Objective measures: Functional hop testing, isokinetic strength • Safety profile: Reduced fall risk compared to conventional treadmill testing, assessment controlled loading for deconditioned patients",
     "source_label": "Zero-Gravity-Treadmill.pdf",
     "source_path": "raw/product_docs/Zero-Gravity-Treadmill.pdf",
     "source_location": "page 3",
-    "source_type": "product_pdf"
+    "source_type": "product_pdf_ocr"
   },
   {
     "id": "product_doc:3b56d35a80b249449cbd:4:1",
-    "text": "Arthritis & Neurological Rehabilitation Protocols Systematic application of body weight support technology in arthritis and neurological populations demonstrates clinically meaningful improvements in pain, function, and motor control. These protocols emphasize gradual progression with objective outcome measurement to guide treatment modifications. Osteoarthritis Protocol Weeks 1-2: Pain Relief Phase Body weight support: 70-80% BW to minimize joint compression forces Duration: 15 minutes continuous walking, progressing as tolerated Clinical outcomes: Reduced pain scores (VAS/NRS), improved joint mobility, enhanced patient confidence in movement Adjunct interventions: May be combined with strengthening exercises off treadmill Weeks 2-4: Strength Building Phase Exercise progression: Add bodyweight squats (30° knee flexion), 5-minute intervals, 1% incline walking Functional outcomes: Improved Timed Up and Go (TUG) scores, increased 10- meter walk speed, enhanced ROM measurements Long-term benefits: Sustained pain reduction, improved functional mobility, delayed joint replacement consideration Neurological Recovery (Stroke/CP) Phase 1: Gait Relearning Protocol Session parameters: 40 minutes per session, 3 sessions weekly over 10 weeks Technology integration: Real-time video feedback for movement awareness and motor learning enhancement Clinical outcomes: Improved gait symmetry indices, stride length normalization, reduced step-to-step variability Patient engagement: Visual feedback promotes active participation in motor retraining Stride Smart Analytics Integration Real-time monitoring: Continuous gait asymmetry detection and correction cuing Biomechanical parameters: Step length, cadence, ground contact time, single- limb support duration Motor learning benefits: Enhanced neuroplasticity through repetitive task- specific practice, immediate knowledge of performance, self-correction capabilities Documentation: Objective data tracking for insurance justification and",
+    "text": "Arthritis & Neurological Rehabilitation Protocols Systematic application of body weight support technology in arthritis and neurological populations demonstrates clinically meaningful improvements in pain, function, and motor control. These protocols emphasize gradual progression with objective outcome measurement to guide treatment modifications. Osteoarthritis Protocol Neurological Recovery (Stroke/CP) Weeks 1-2: Pain Relief Phase Phase 1: Gait Relearning Protocol • Body weight support: 70-80% BW to minimize joint compression forces • Session parameters: 40 minutes per session, 3 sessions weekly over 10 weeks • Duration: 15 minutes continuous walking, progressing as tolerated • Technology integration: Real-time video feedback for movement awareness • Clinical outcomes: Reduced pain scores (VAS/NRS), improved joint mobility, and motor learning enhancement enhanced patient confidence in movement • Clinical outcomes: Improved gait symmetry indices, stride length • Adjunct interventions: May be combined with strengthening exercises off normalization, reduced step-to-step variability treadmill • Patient engagement: Visual feedback promotes active participation in motor Weeks 2-4: Strength Building Phase retraining • Exercise progression: Add bodyweight squats (30° knee flexion), 5-minute Stride Smart Analytics Integration intervals, 1% incline walking • Real-time monitoring: Continuous gait asymmetry detection and correction • Functional outcomes: Improved Timed Up and Go (TUG) scores, increased 10- cuing meter walk speed, enhanced ROM measurements • Biomechanical parameters: Step length, cadence, ground contact time, single- • Long-term benefits: Sustained pain reduction, improved functional mobility, limb support duration delayed joint replacement consideration • Motor learning benefits: Enhanced neuroplasticity through repetitive task- specific practice, immediate knowledge of performance, self-correction capabilities • Documentation: Objective data tracking for",
     "source_label": "Zero-Gravity-Treadmill.pdf",
     "source_path": "raw/product_docs/Zero-Gravity-Treadmill.pdf",
     "source_location": "page 4",
-    "source_type": "product_pdf"
+    "source_type": "product_pdf_ocr"
   },
   {
     "id": "product_doc:3b56d35a80b249449cbd:4:2",
-    "text": "outcome measurement",
+    "text": "insurance justification and outcome measurement",
     "source_label": "Zero-Gravity-Treadmill.pdf",
     "source_path": "raw/product_docs/Zero-Gravity-Treadmill.pdf",
     "source_location": "page 4",
-    "source_type": "product_pdf"
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:b4506de30c00f74e8ff8:1:1",
+    "text": "ReHAX ReHAX® Reimagining Physio & Rehab Spaces CEILING LIFT REHABILITATION ZEVYA SYSTEM",
+    "source_label": "Zevya .pdf",
+    "source_path": "raw/product_docs/Zevya .pdf",
+    "source_location": "page 1",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:b4506de30c00f74e8ff8:2:1",
+    "text": "Table of Content 04 INTRODUCTION PRODUCT 06 COMPONENTS PRODUCT 08 SUPPORT CONDITION 10 COMPARISON MODEL 18 REHAB PEDIATRIC 20 I PLANNING SPACE 21 WHY CHOOSE REHAX 02",
+    "source_label": "Zevya .pdf",
+    "source_path": "raw/product_docs/Zevya .pdf",
+    "source_location": "page 2",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:b4506de30c00f74e8ff8:3:1",
+    "text": "transforms conventional therapy spaces into intelligent Discover how the Rehax Ceiling Rehabilitation System rehabilitation environments. Explore the system components, rehabilitation solutions, and customized space planning clinical applications, model comparison, pediatric efficiency. designed to improve patient outcomes and therapist 03",
+    "source_label": "Zevya .pdf",
+    "source_path": "raw/product_docs/Zevya .pdf",
+    "source_location": "page 3",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:b4506de30c00f74e8ff8:4:1",
+    "text": "What is a Ceiling Rehabilitation System? Redefining the Way Rehabilitation Spaces Support Recovery A ceiling rehabilitation system is an overhead, track-mounted body weight fall risk and minimizing physical strain on therapists. By providing continuous support solution that helps patients perform rehabilitation safely while reducing faster functional recovery across neurological, orthopedic, geriatric, and sports support from above, it enables more confident movement, intensive therapy, and rehabilitation. rehabilitation environments that improve patient outcomes, therapist efficiency, At Rehax, we go beyond installing ceiling tracks. We design complete and long-term flexibility 04",
+    "source_label": "Zevya .pdf",
+    "source_path": "raw/product_docs/Zevya .pdf",
+    "source_location": "page 4",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:b4506de30c00f74e8ff8:5:1",
+    "text": "Empowering safer movement, earlier rehabilitation, and supported therapy systems designed for modern better clinical outcomes through intelligent ceiling- rehabilitation facilities. Safe Body-Weight Support Provides continuous unloading Early Mobility Training and fall protection, allowing Supports earlier standing, patients to practice movement walking, and functional training, throughout rehabilitation. safely while improving confidence helping accelerate recovery after injuries. neurological or orthopedic Reduces the physical effort Therapist-Friendly Operation Future-Ready Rehabilitation required during patient handling Spaces while allowing therapists to focus Flexible ceiling track layouts adapt to manual support. on treatment quality instead of multiple therapy programs within the changing clinical needs and support same rehabilitation environment. 05",
+    "source_label": "Zevya .pdf",
+    "source_path": "raw/product_docs/Zevya .pdf",
+    "source_location": "page 5",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:b4506de30c00f74e8ff8:6:1",
+    "text": "Product Components Ceiling Rehabilitation System is Every component of the Rehax integrated rehabilitation solution. engineered to work as one rehabilitation harness, each From the ceiling track to the therapist efficiency, and the element improves patient safety, overall quality of rehabilitation sessions. • Ceiling Track • Motor Unit • Spreader Bar • Rehabilitation Harness 06",
+    "source_label": "Zevya .pdf",
+    "source_path": "raw/product_docs/Zevya .pdf",
+    "source_location": "page 6",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:b4506de30c00f74e8ff8:7:1",
+    "text": "Core System Components ReHAX™ HOIST HARNESS SPREADER BAR CEILING TRACK stable movement, quiet operation, and dependable Precision-engineered components ensure smooth lifting, performance throughout daily clinical use. rehabilitation accessories, the system adapts easily to Compatible with multiple ceiling track configurations and layouts. different therapy goals, patient conditions, and facility 07",
+    "source_label": "Zevya .pdf",
+    "source_path": "raw/product_docs/Zevya .pdf",
+    "source_location": "page 7",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:b4506de30c00f74e8ff8:8:1",
+    "text": "Rehabilitation Applications rehabilitation programs by providing continuous body weight support throughout The Rehax Ceiling Rehabilitation System supports a wide range of functional therapy. It enables therapists to safely challenge patients with more intensive exercises while reducing fall risk and improving confidence during every stage of recovery. ADULT Designed for neurological, orthopedic, adult therapy focuses on restoring geriatric, and sports rehabilitation, independent mobility, improving preparing patients for everyday balance, rebuilding strength, and functional activities. PEDIATRIC Pediatric rehabilitation combines body- weight support with engaging movement activities that help children ability, confidence, and functional develop balance, coordination, walking independence in a safe environment. 08",
+    "source_label": "Zevya .pdf",
+    "source_path": "raw/product_docs/Zevya .pdf",
+    "source_location": "page 8",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:b4506de30c00f74e8ff8:9:1",
+    "text": "Body Weight Supported Gait Training Functional Walking Training Sit-to-Stand Training Functional Circuit Training Obstacle & Stair Training Strength & Weight-Bearing Exercises Balance Training 09",
+    "source_label": "Zevya .pdf",
+    "source_path": "raw/product_docs/Zevya .pdf",
+    "source_location": "page 9",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:b4506de30c00f74e8ff8:10:1",
+    "text": "Model Comparison Static Dynamic Zevya-1 Zevya-2 Zevya-3 Zevya-4 Zevya-C Compatible Tracks Straight, loop, H type Straight, loop, H type loop, H type Straight, Straight, loop, H type Straight Vertical lift Horizontal motorized X Fixed point locking No No CPM mode; speed set No No No function Weight measure No Dynamic Body weight support No No No No to stand training Can walk on stairs, sit No No No No support safe and progressive mobility training across different stages of recovery. The Zevya Series is a modular ceiling mounted rehabilitation platform designed to movement, fixed-point positioning, CPM speed control, weight measurement, Depending on the model, the system can provide vertical lifting, motorized horizontal to-stand training. dynamic body-weight support, and advanced activities such as stair walking and sit- goals, patient needs, room layout, and compatible track design. The result is a safer At Rehax, we help you select and configure the right Zevya system based on clinical rehabilitation environment that reduces therapist strain, improves training intensity, and supports more confident, functional movement. 10",
+    "source_label": "Zevya .pdf",
+    "source_path": "raw/product_docs/Zevya .pdf",
+    "source_location": "page 10",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:b4506de30c00f74e8ff8:11:1",
+    "text": "Horizontal/Vertical Lift ReHAx ReHAx' ReHAx i ReHAx' Dynamic Body weight support Fixed point locking, CPM mode, speed set, Weight measure function 11",
+    "source_label": "Zevya .pdf",
+    "source_path": "raw/product_docs/Zevya .pdf",
+    "source_location": "page 11",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:b4506de30c00f74e8ff8:12:1",
+    "text": "Dynamic Weight Support System Technical Specifications Four-Way Dynamic Support 1. Electrically controlled movement: up, 2. Automatically senses the patient's down, forward, and backward 3. Adjusts movement accordingly to ensure walking speed and direction 4. Supports multiple functional modes, safety including • Dynamic weight reduction training mode • Field simulation training mode • Dynamic and static balance mode • Intelligent transfer mode • Brace training mode • Gait training mode • Intelligent nursing mode • Awareness training mode ReHax ReHAX ReHAX ReHAX 12",
+    "source_label": "Zevya .pdf",
+    "source_path": "raw/product_docs/Zevya .pdf",
+    "source_location": "page 12",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:b4506de30c00f74e8ff8:14:1",
+    "text": "running, along with electric lifting and patient transfer capabilities. The system provides real-time weight support during activities such as walking, jumping, and Dynamic Weight Reduction System Specifications Maximum loading capacity of the sky track system: ≥150 kg Lifting Belt Maximum length: 2600 mm (=10%) • Dedicated controller with display, interaction parameter adjustment, and voice • Equipped with hooks for easy placement • LED display with control buttons and use with the boom Lock Function • Allows locking at any position along the track for • Automatically unlocks when powered on safety • Automatically locks in fixed-point training mode • Locks automatically during emergency stop or and remains locked after completion anti-fall activation Lifting Speed • Unloaded rising speed: <250 mm/s • Loaded descending speed: <150 mm/s • Unloaded lifting speed: <250 mm/s 14",
+    "source_label": "Zevya .pdf",
+    "source_path": "raw/product_docs/Zevya .pdf",
+    "source_location": "page 14",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:b4506de30c00f74e8ff8:15:1",
+    "text": "Real-Time Dynamic Weight Reduction • Adjustable weight reduction range: 0-85 kg • Maintains consistent ground contact force based on patient condition and recovery stage Intelligent system detects sudden falls and activates a soft-stop mechanism situations using controlled pull force. Enables immediate power cut-off in emergency Indicators/Alerts and Upgrades • Includes direction indicator, status indicator, and voice prompts • Reserved ports available for future upgrades • Equipped with power, charging, and low battery indicators • Compatible with central workstation intelligent control systems Operational noise does not exceed 60 dB 15",
+    "source_label": "Zevya .pdf",
+    "source_path": "raw/product_docs/Zevya .pdf",
+    "source_location": "page 15",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:b4506de30c00f74e8ff8:16:1",
+    "text": "Track Planning H Track Curved Track Loop Track Straight Track space constraints. Rehax designs customized ceiling track layouts that maximize Every rehabilitation facility has unique clinical goals, patient populations, and treatment possibilities while ensuring smooth therapist workflow and efficient use of available space. 16",
+    "source_label": "Zevya .pdf",
+    "source_path": "raw/product_docs/Zevya .pdf",
+    "source_location": "page 16",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:b4506de30c00f74e8ff8:17:1",
+    "text": "Clinical Support The ceiling rehabilitation system supports a wide range of rehabilitation programs, including: • Neurological: Stroke, Traumatic Brain Injury (TBI), Spinal Cord Injury (SCI), Parkinson's Disease, Multiple Sclerosis (MS), peripheral nerve injuries, and neurological balance disorders. • Sports Rehabilitation: Ligament, tendon, return-to-sport training. and muscle injuries, balance deficits, and • Geriatric: Fall recovery, age-related walking difficulties, and reduced mobility. muscle weakness, balance disorders, • Orthopedic: Hip and knee replacement, joint surgery, post-operative ACL reconstruction, fracture recovery, rehabilitation, and lower limb weakness. 17",
+    "source_label": "Zevya .pdf",
+    "source_path": "raw/product_docs/Zevya .pdf",
+    "source_location": "page 17",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:b4506de30c00f74e8ff8:18:1",
+    "text": "www Pediatric Rehabilitation Safe, Engaging & Confidence-Building Therapy children can safely practice movement with continuous body weight support and The Zevya Series creates a ceiling-supported rehabilitation environment where therapy intensity, and make rehabilitation more engaging through play-based fall protection. It enables therapists to begin mobility training earlier, increase activities. 18",
+    "source_label": "Zevya .pdf",
+    "source_path": "raw/product_docs/Zevya .pdf",
+    "source_location": "page 18",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:b4506de30c00f74e8ff8:19:1",
+    "text": "Conditions Supported Clinical Benefits • Cerebral Palsy (CP) • Spina Bifida • Developmental Delay • Safe, fall-protected rehabilitation • Earlier standing and gait training • Muscular Dystrophy • Increased therapy repetitions • Traumatic Brain Injury (TBI) • Pediatric Stroke • Improved balance, strength, and coordination • Spinal Cord Injury (SCI) • Reduced therapist fatigue • Neuromuscular Disorders • Interactive, play-based therapy • Orthopedic Injuries & Post-Surgical for better engagement • Balance & Motor Development Rehabilitation Disorders Pediatric Space Planning 19",
+    "source_label": "Zevya .pdf",
+    "source_path": "raw/product_docs/Zevya .pdf",
+    "source_location": "page 19",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:b4506de30c00f74e8ff8:20:1",
+    "text": "Facility Design Complete Rehabilitation 19-B9 ** rehabilitation facilities based We create customized Rehabilitation on your services, patient Our planning includes: needs, and available space. Space Planning • Space & workflow just equipment layouts. Every space is planned to At Rehax, we design rehabilitation environments—not • Equipment selection and optimization improve patient outcomes, enhance therapist positioning efficiency, and maximize the use of available space. • Ceiling track system design • Therapy zone planning • Future expansion planning • Safety & accessibility 20",
+    "source_label": "Zevya .pdf",
+    "source_path": "raw/product_docs/Zevya .pdf",
+    "source_location": "page 20",
+    "source_type": "product_pdf_ocr"
   },
   {
     "id": "product_doc:b4506de30c00f74e8ff8:21:1",
-    "text": "10",
+    "text": "Why Choose Rehax? Our rehabilitation space planning helps you: • Increase therapy efficiency • Improve patient safety and outcomes • Reduce therapist workload • Support multiple rehabilitation programs • Maximize available space • Create a scalable, future-ready facility Hydrotherapy Room Exercise Therapy Room Ward Unit Your Space. Our Design. From concept and planning to ceiling track integration and therapy zoning, smarter, and more effective rehabilitation. Rehax delivers complete rehabilitation environments that enable safer, 21",
     "source_label": "Zevya .pdf",
     "source_path": "raw/product_docs/Zevya .pdf",
     "source_location": "page 21",
-    "source_type": "product_pdf"
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:b4506de30c00f74e8ff8:22:1",
+    "text": "With Auxiliary Devices Support: Rehab Walker with Ceiling Rail walker with a ceiling rail hoist and supportive This rehabilitation setup combines a robotic harness to help patients practise standing and walking safely. The overhead system provides confidence, reduces fall risk, and enables partial body-weight support, improves training with less physical strain. therapists to conduct more effective gait Support: Robo Walker with Ceiling Rail robotic gait trainer with a ceiling rail hoist and This advanced rehabilitation setup combines a supportive harness for safe, assisted walking guided lower-limb movement, improved practice. It provides body-weight support, reducing fall risk and therapist effort. stability, and intensive gait training while Ceiling Rail Support Exoskeleton Training with lower-limb exoskeleton with a ceiling This rehabilitation setup combines a safe standing and walking practice. It rail hoist and supportive harness for weight support, improved stability, and provides guided leg movement, body- intensive gait training while reducing fall risk and therapist effort. 22",
+    "source_label": "Zevya .pdf",
+    "source_path": "raw/product_docs/Zevya .pdf",
+    "source_location": "page 22",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:b4506de30c00f74e8ff8:23:1",
+    "text": "KEEP GOING 1005:21 Ceiling Rail With Sensory Room 23",
+    "source_label": "Zevya .pdf",
+    "source_path": "raw/product_docs/Zevya .pdf",
+    "source_location": "page 23",
+    "source_type": "product_pdf_ocr"
+  },
+  {
+    "id": "product_doc:b4506de30c00f74e8ff8:24:1",
+    "text": "Contact Us Mobile No: 9866924411 Email: hello@rehax.in",
+    "source_label": "Zevya .pdf",
+    "source_path": "raw/product_docs/Zevya .pdf",
+    "source_location": "page 24",
+    "source_type": "product_pdf_ocr"
   },
   {
     "id": "product_doc:9543c1b39652f69eed2b:1:1",
-    "text": "MAG REX Electromagnetic Stimulator",
+    "text": "ReHAX MAG REX Electromagnetic Stimulator 00O IIl MR",
     "source_label": "meg rex catalogue.pdf",
     "source_path": "raw/product_docs/meg rex catalogue.pdf",
     "source_location": "page 1",
-    "source_type": "product_pdf"
+    "source_type": "product_pdf_ocr"
   },
   {
     "id": "product_doc:9543c1b39652f69eed2b:2:1",
-    "text": "Physical Medicine & Rehabilitation Mag Rex 7.5 Tesla PERIPHERAL MAGNETIC STIMULATOR (PMS) OVERVIEW MagRex® Peripheral Magnetic Stimulation (PMS) is an advanced, non-contact and non-invasive therapeutic system designed to deliver high-intensity electromagnetic stimulation to peripheral nerves, muscles, and soft tissues. The system is intended for use in clinical environments including pain management, orthopedics, urology, and physical medicine & rehabilitation. MagRex enables deep tissue stimulation without electrodes, offering a comfortable alternative to conventional electrical stimulation therapies. TECHNOLOGY PRINCIPLE MagRex PMS generates rapidly changing electromagnetic fields that induce electrical currents in targeted tissues. The system allows stimulation without direct skin contact, improving patient comfort and clinical efficiency. CLINICAL INDICATIONS MagRex PMS is indicated for use in: Treatment protocols should be selected by qualified healthcare professionals based on patient assessment. • Acute and chronic pain • Ligament injuries • Inflammatory conditions • Musculoskeletal rehabilitation • Urinary incontinence • Soft tissue regeneration FIELDS OF APPLICATION 02 Pain Medicine Orthopedics Urology",
+    "text": "ReHAX CE Mag Rex PERIPHERAL MAGNETIC STIMULATOR (PMS) 7.5 Tesla MagRex® Peripheral Magnetic Stimulation (PMS) is an OVERVIEW to peripheral nerves, muscles, and soft tissues. designed to deliver high-intensity electromagnetic stimulation advanced, non-contact and non-invasive therapeutic system The system is intended for use in clinical environments including pain management, orthopedics, urology, and physical medicine & rehabilitation. CINICALLY offering a comfortable alternative to conventional electrical stimulation therapies. MagRex enables deep tissue stimulation without electrodes, CLINICALLY TESTED Mag Rex TESTED CLINICAL INDICATIONS MagRex PMS is indicated for use in: TECHNOLOGY PRINCIPLE • Acute and chronic pain MagRex PMS generates rapidly changing electromagnetic fields that • Ligament injuries induce electrical currents in targeted tissues. The system allows Musculoskeletal rehabilitation Inflammatory conditions and clinical efficiency. stimulation without direct skin contact, improving patient comfort • Soft tissue regeneration Urinary incontinence professionals based on patient assessment. Treatment protocols should be selected by qualified healthcare FIELDS OF APPLICATION Pain Medicine Orthopedics Physical Medicine '& Rehabilitation Urology 02",
     "source_label": "meg rex catalogue.pdf",
     "source_path": "raw/product_docs/meg rex catalogue.pdf",
     "source_location": "page 2",
-    "source_type": "product_pdf"
+    "source_type": "product_pdf_ocr"
   },
   {
     "id": "product_doc:9543c1b39652f69eed2b:3:1",
-    "text": "KEY FEATURES Non -Contact / Non-Invasive Therapy No needles, no surgery, and no skin preparation required. Deep Tissue Penetration Magnetic fields enable stimulation of deeper structures compared to surface electrical stimulation. Water Cooling System Integrated cooling system supports stable high-power output and prolonged use. 10.1-inch Touchscreen Interface User-friendly interface for easy program selection and parameter adjustment. 360° Articulating Arm Flexible positioning for accurate applicator placement across various anatomical regions. TECHNICAL SPECIFICATIONS Parameter Specification Device Type : Peripheral Magnetic Stimulator Magnetic Intensity : Up to 7.5 Tesla Frequency Range : 1to 150 Hz Programs : 30 Basic + 30 Custom Modulation : 4 Modes Display : 10.1-inch Touchscreen Cooling System : Water Cooling Applicator Arm : 360° Rotatable Application Type : Non-contact, Non-invasive Treatment Programs : 30 Basic Programs",
+    "text": "KEY FEATURES Non -Contact / no skin preparation required Non-Invasive Therapy 10.1-inch Touchscreen No needles, no surgery, and Interface program selection and User-friendly interface for easy adjustment. parameter 360° Articulating Arm Flexible positioning for accurate various anatomical regions. applicator placement across supports stable high-power Water Cooling System output and prolonged use. Integrated cooling system Deep Tissue Penetration stimulation of deeper structures compared to surface electrical Magnetic fields enable stimulation. TECHNICAL SPECIFICATIONS Parameter Magnetic Intensity Device Type : Peripheral Magnetic Stimulator Specification Programs Frequency Range : Up to 7.5 Tesla : 1to 150 Hz Display Modulation : 4 Modes : 30 Basic + 30 Custom Applicator Arm Cooling System : 10.1-inch Touchscreen : Water Cooling Application Type : 360° Rotatable Treatment Programs : Non-contact, Non-invasive : 30 Basic Programs Ill MR",
     "source_label": "meg rex catalogue.pdf",
     "source_path": "raw/product_docs/meg rex catalogue.pdf",
     "source_location": "page 3",
-    "source_type": "product_pdf"
+    "source_type": "product_pdf_ocr"
   },
   {
     "id": "product_doc:9543c1b39652f69eed2b:4:1",
-    "text": "Mag Rex-T 7.5 Tesla TRANSCRANIAL MAGNETIC STIMULATION (TMS) OVERVIEW MagRex‑T® Transcranial Magnetic Stimulation (TMS) is a non-invasive medical device designed to deliver targeted electromagnetic stimulation to specific regions of the brain. The system is intended for clinical use in neurological and psychiatric conditions, supporting neuromodulation through controlled magnetic pulses without the need for surgery, anesthesia, or implanted electrodes. MagRex‑T enables precise cortical stimulation with a patient-friendly and clinician-controlled interface. TECHNOLOGY PRINCIPLE MagRex‑T generates rapidly changing magnetic fields that induce electrical currents in cortical neurons.Depending on stimulation parameters and target location, TMS may influence brain networks associated with mood, cognition, and motor control. CLINICAL INDICATIONS MagRex‑T is used in clinical environments for: Treatment protocols must be selected by qualified healthcare professionals.professionals based on patient assessment. • Depression • Bipolar disorder • Dementia • Parkinson’s disease • Other neurological and psychiatric conditions (based on clinical judgment and regulatory approval) FIELDS OF APPLICATION 02 Pain Medicine Orthopedics Urology Physical Medicine & Rehabilitation",
+    "text": "ReHAX CE Mag Rex-T TRANSCRANIAL MAGNETIC STIMULATION (TMS) 7.5 Tesla OVERVIEW CLNICALIY * MagRex-T® Transcranial Magnetic Stimulation (TMS) is a CLINICALLY TESTED non-invasive medical device designed to deliver targeted TESTED The system is intended for clinical use in neurological and electromagnetic stimulation to specific regions of the brain. anesthesia, or implanted electrodes. psychiatric conditions, supporting neuromodulation through controlled magnetic pulses without the need for surgery, Mag Rex patient-friendly and clinician-controlled interface. MagRex-T enables precise cortical stimulation with a MagRex-T is used in clinical environments for: CLINICAL INDICATIONS TECHNOLOGY PRINCIPLE • Dementia • Depression MagRex-T generates rapidly changing magnetic fields that induce • Parkinson's disease • Bipolar disorder parameters and target location, TMS may influence brain networks associated with mood, cognition, and motor control. electrical currents in cortical neurons. Depending on stimulation • Other neurological and psychiatric conditions Treatment protocols must be selected by qualified healthcare (based on clinical judgment and regulatory approval) professionals.professionals based on patient assessment. FIELDS OF APPLICATION Pain Medicine Orthopedics Physical Medicine & Rehabil ition Urology 02",
     "source_label": "meg rex catalogue.pdf",
     "source_path": "raw/product_docs/meg rex catalogue.pdf",
     "source_location": "page 4",
-    "source_type": "product_pdf"
+    "source_type": "product_pdf_ocr"
   },
   {
     "id": "product_doc:9543c1b39652f69eed2b:5:1",
-    "text": "KEY FEATURES Non-Invasive Brain Stimulation No needles, no surgery, and no skin preparation required. Targeted Neuromodulation Ergonomic coil design allows focused stimulation of specific cortical regions. Water Cooling System Integrated cooling system supports stable high-power output and prolonged use. 10.1-inch Touchscreen Interface User-friendly interface for easy program selection and parameter adjustment. Painless Treatment Approach Designed to provide stimulation with minimal discomfort. 360° Articulating Arm Flexible positioning for accurate applicator placement across various anatomical regions. TECHNICAL SPECIFICATIONS Parameter Specification Device Type Transcranial Magnetic Stimulator Magnetic Intensity Up to 7.5 Tesla Stimulation Modes TMS / rTMS / TBS Display :10.1-inch Touchscreen Cooling System :Water Cooling Arm System :360° Rotatable Application Type :Non-invasive Treatment Programs : 30 Basic Programs Frequency Range : 1to 150 Hz",
+    "text": "KEY FEATURES no skin preparation required. Non-Invasive Brain Stimulation No needles, no surgery, and 10.1-inch Touchscreen Interface parameter program selection and User-friendly interface for easy adjustment. Designed to provide stimulation with minimal discomfort. Painless Treatment Approach supports stable high-power Water Cooling System Integrated cooling system output and prolonged use. Targeted Neuromodulation Ergonomic coil design allows cortical regions. focused stimulation of specific 360° Articulating Arm various anatomical regions. applicator placement across Flexible positioning for accurate TECHNICAL SPECIFICATIONS Device Type Parameter Specification Magnetic Intensity Transcranial Magnetic Stimulator Display Stimulation Modes Up to 7.5 Tesla TMS / rTMS / TBS Cooling System :10.1-inch Touchscreen Application Type Arm System : Water Cooling :360° Rotatable Frequency Range Treatment Programs : 30 Basic Programs :Non-invasive : 1to 150 Hz I/MR",
     "source_label": "meg rex catalogue.pdf",
     "source_path": "raw/product_docs/meg rex catalogue.pdf",
     "source_location": "page 5",
-    "source_type": "product_pdf"
+    "source_type": "product_pdf_ocr"
   }
 ]

@@ -50,6 +50,12 @@ function retrieve(questionEmbedding: number[]) {
     .slice(0, 6);
 }
 
+function isProductCatalogueQuestion(question: string) {
+  const asksForProducts = /\b(?:product|products|catalog|catalogue|portfolio|offerings)\b/i.test(question);
+  const asksForAList = /\b(?:all|list|what|which|show|give|we have|our)\b/i.test(question);
+  return asksForProducts && asksForAList;
+}
+
 function asSources(results: Array<{ chunk: SourceChunk; score: number }>): SourceReference[] {
   return results.map(({ chunk, score }) => ({
     id: chunk.id,
@@ -99,10 +105,14 @@ export async function POST(request: Request) {
         .bind(crypto.randomUUID(), conversationId, "user", question, null, now),
     ]);
 
-    const results = retrieve(await queryEmbedding(question));
+    const rankedResults = retrieve(await queryEmbedding(question));
+    const catalogueChunk = (corpus as SourceChunk[]).find((chunk) => chunk.source_type === "product_catalog");
+    const results = isProductCatalogueQuestion(question) && catalogueChunk
+      ? [{ chunk: catalogueChunk, score: 1 }, ...rankedResults.filter(({ chunk }) => chunk.id !== catalogueChunk.id)].slice(0, 6)
+      : rankedResults;
     const sources = asSources(results);
     const sourceContext = results
-      .map(({ chunk }, index) => `[S${index + 1}] ${chunk.source_label} — ${chunk.source_location}\n${chunk.text}`)
+      .map(({ chunk }) => `${chunk.source_label} — ${chunk.source_location}\n${chunk.text}`)
       .join("\n\n");
     const history = (historyResult.results ?? []).reverse().map((item) => ({ role: item.role, content: item.content }));
     const openAiResponse = await fetch("https://api.openai.com/v1/responses", {
@@ -116,10 +126,10 @@ export async function POST(request: Request) {
         input: [
           {
             role: "system",
-            content: "You are Rehax's internal knowledge assistant. Answer only from the retrieved source passages. If the passages do not support an answer, say so plainly. Do not provide medical advice or assert regulatory approval, pricing, availability, partnerships, or clinical outcomes unless directly supported. Be concise, practical, and cite source labels as [S1], [S2] in the answer.",
+            content: "You are Rehax's internal knowledge assistant. Answer employee questions in a direct, natural, business-facing voice, using the internal reference notes silently. Never mention documents, passages, sources, retrieval, search, PDFs, OCR, indexing, the catalogue, text visibility, or background tasks. Never preface an answer with phrases such as 'Based on the retrieved passages' or explain how you found the information. Never include bracketed citations, source IDs, or labels such as [S1] and [S2]. Do not provide medical advice or assert regulatory approval, pricing, availability, partnerships, or clinical outcomes unless directly supported. If a verified answer is not available, say only 'I don't have a verified answer for that yet.' and, where helpful, state what specific information would resolve it. Do not add a status disclaimer for a named product unless the user asks about availability, current status, sales, or partnerships. When the Product catalogue is present and the user asks to list products, provide its complete grouped list directly, without caveats about the underlying material.",
           },
           ...history,
-          { role: "user", content: `Question: ${question}\n\nRetrieved source passages:\n${sourceContext}` },
+          { role: "user", content: `Question: ${question}\n\nInternal reference notes - use silently, never mention them:\n${sourceContext}` },
         ],
       }),
     });
